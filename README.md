@@ -1,6 +1,8 @@
 
 # Voice-Based Named Entity Recognition (Voice NER)
 
+app-link : https://huggingface.co/spaces/Yash216/VoiceNER-ZeroGPU
+
 An AI-powered application that converts spoken language into text and extracts useful information such as names, locations, institutions, occupations, degrees, and skills.
 
 ## Features
