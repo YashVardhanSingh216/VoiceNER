@@ -1,0 +1,235 @@
+[
+  {
+    "audio": "audio_09.wav",
+    "text": " Sneha Sharma is a research scientist at Samsung in Noida. She completed her PhD from IIT Madras. Her research focuses on deep learning, neural networks, computer vision, and natural language processing.",
+    "entities": [
+      {
+        "start": 1,
+        "end": 13,
+        "label": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 37,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "label": "ORG"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "label": "LOCATION"
+      },
+      {
+        "start": 77,
+        "end": 80,
+        "label": "DEGREE"
+      },
+      {
+        "start": 86,
+        "end": 96,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 122,
+        "end": 135,
+        "label": "SKILLS"
+      },
+      {
+        "start": 137,
+        "end": 152,
+        "label": "SKILLS"
+      },
+      {
+        "start": 154,
+        "end": 169,
+        "label": "SKILLS"
+      },
+      {
+        "start": 175,
+        "end": 202,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_12.wav",
+    "text": " Last summer, I visited Jaipur with my family. We spent three days exploring Hawa Mahal, Amber Fort and the local markets. On our second day, we travelled to Ajmer and visited the famous Dargah Sharif. The weather was quite pleasant and we enjoyed trying traditional Rajasthani food.",
+    "entities": [
+      {
+        "start": 24,
+        "end": 30,
+        "label": "LOCATION"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "label": "LOCATION"
+      },
+      {
+        "start": 89,
+        "end": 99,
+        "label": "LOCATION"
+      },
+      {
+        "start": 158,
+        "end": 163,
+        "label": "LOCATION"
+      },
+      {
+        "start": 187,
+        "end": 200,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_16.wav",
+    "text": " Last weekend, my sister bought a new laptop from Reliance Digital in Delhi. She also purchased a wireless mouse and a pair of headphones. We compared prices on Amazon and Flipkart before deciding where to buy everything.",
+    "entities": [
+      {
+        "start": 50,
+        "end": 66,
+        "label": "ORG"
+      },
+      {
+        "start": 70,
+        "end": 75,
+        "label": "LOCATION"
+      },
+      {
+        "start": 161,
+        "end": 167,
+        "label": "ORG"
+      },
+      {
+        "start": 172,
+        "end": 180,
+        "label": "ORG"
+      }
+    ]
+  },
+  {
+    "audio": "audio_22.wav",
+    "text": " Air pollution has become a serious problem in many Indian cities. New Delhi often experiences poor air quality during the winter months. Planting trees, using public transportation and reducing waste can help protect the environment.",
+    "entities": [
+      {
+        "start": 67,
+        "end": 76,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_27.wav",
+    "text": "My name is Ananya Verma and I work as software engineer at Amazon in Pune.",
+    "entities": [
+      {
+        "start": 11,
+        "end": 23,
+        "label": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 55,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "label": "ORG"
+      },
+      {
+        "start": 69,
+        "end": 73,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_28.wav",
+    "text": "I completed my Bachelor of Technology from the Indian Institute of Technology, Kanpur",
+    "entities": [
+      {
+        "start": 15,
+        "end": 37,
+        "label": "DEGREE"
+      },
+      {
+        "start": 47,
+        "end": 77,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 79,
+        "end": 85,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_34.wav",
+    "text": "Currently working at Adobe in Noida, I am a data analyst named Karan Malhotra.",
+    "entities": [
+      {
+        "start": 21,
+        "end": 26,
+        "label": "ORG"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "label": "LOCATION"
+      },
+      {
+        "start": 44,
+        "end": 56,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 63,
+        "end": 77,
+        "label": "PERSON"
+      }
+    ]
+  },
+  {
+    "audio": "audio_37.wav",
+    "text": "Aman works at Microsoft in Bengaluru, while his colleague Sneha is employed at Accenture in Mumbai.",
+    "entities": [
+      {
+        "start": 0,
+        "end": 4,
+        "label": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "label": "ORG"
+      },
+      {
+        "start": 27,
+        "end": 36,
+        "label": "LOCATION"
+      },
+      {
+        "start": 58,
+        "end": 63,
+        "label": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 88,
+        "label": "ORG"
+      },
+      {
+        "start": 92,
+        "end": 98,
+        "label": "LOCATION"
+      }
+    ]
+  }
+]

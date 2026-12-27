@@ -1,0 +1,260 @@
+[
+    {
+        "audio": "audio_04.wav",
+        "text": " My colleague is Aman Gupta. He is an Artificial Intelligence Engineer at Microsoft in Hyderabad. He completed his MTECH from IIT Kanpur. His main areas of expertise are deep learning, computer vision, pytorch, and natural language processing.",
+        "entities": [
+            {
+                "start": 17,
+                "end": 27,
+                "label": "PERSON"
+            },
+            {
+                "start": 38,
+                "end": 70,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 74,
+                "end": 83,
+                "label": "ORG"
+            },
+            {
+                "start": 87,
+                "end": 96,
+                "label": "LOCATION"
+            },
+            {
+                "start": 115,
+                "end": 120,
+                "label": "DEGREE"
+            },
+            {
+                "start": 126,
+                "end": 136,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 170,
+                "end": 183,
+                "label": "SKILLS"
+            },
+            {
+                "start": 185,
+                "end": 200,
+                "label": "SKILLS"
+            },
+            {
+                "start": 202,
+                "end": 209,
+                "label": "SKILLS"
+            },
+            {
+                "start": 215,
+                "end": 242,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "real"
+    },
+    {
+        "audio": "audio_18.wav",
+        "text": " Smartphones have become an important part of our daily lives. I usually use my phone to read news, communicate with friends, watch educational videos and manage my schedule. However, spending too much time on social media can affect productivity.",
+        "entities": [],
+        "source": "real"
+    },
+    {
+        "audio": "audio_26.wav",
+        "text": " Hello everyone, my name is Akash and I am from Delhi. I am currently pursuing my Bachelor of Technology at Indian Institute of Information Technology, Bhagalpur. I am a passionate learner who enjoys exploring new technologies, improving my skills and taking on new challenges. I am particularly interested in developing my technical knowledge and growing as a person. I look forward to learning new things, meeting new people and making the most of the opportunities ahead. Thank you.",
+        "entities": [
+            {
+                "start": 28,
+                "end": 33,
+                "label": "PERSON"
+            },
+            {
+                "start": 82,
+                "end": 104,
+                "label": "DEGREE"
+            },
+            {
+                "start": 108,
+                "end": 161,
+                "label": "INSTITUTION"
+            }
+        ],
+        "source": "real"
+    },
+    {
+        "audio": "audio_13.wav",
+        "text": " Yesterday, my friend Rohit and I went to a restaurant called the Yellow Chilli in Lucknow. We ordered paneer tikka, butter naan and dal makhani. The restaurant was crowded, but the food was delicious. We decided to visit again next month.",
+        "entities": [
+            {
+                "start": 22,
+                "end": 27,
+                "label": "PERSON"
+            },
+            {
+                "start": 66,
+                "end": 79,
+                "label": "ORG"
+            },
+            {
+                "start": 83,
+                "end": 90,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "real"
+    },
+    {
+        "audio": "audio_35.wav",
+        "text": "I have hands-on experience with Python, C++, Java, SQL, Power BI, Tableau, and machine learning.",
+        "entities": [
+            {
+                "start": 32,
+                "end": 38,
+                "label": "SKILLS"
+            },
+            {
+                "start": 40,
+                "end": 43,
+                "label": "SKILLS"
+            },
+            {
+                "start": 45,
+                "end": 49,
+                "label": "SKILLS"
+            },
+            {
+                "start": 51,
+                "end": 54,
+                "label": "SKILLS"
+            },
+            {
+                "start": 56,
+                "end": 64,
+                "label": "SKILLS"
+            },
+            {
+                "start": 66,
+                "end": 73,
+                "label": "SKILLS"
+            },
+            {
+                "start": 79,
+                "end": 95,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "real"
+    },
+    {
+        "audio": "audio_47.wav",
+        "text": "After completing my Bachelor of Technology in Electronics and Communication Engineering from NIT Trichy, I decided to pursue higher education in artificial intelligence. I applied to several universities and eventually joined the Indian Institute of Science in Bengaluru for a research program. My research focuses on natural language processing, speech recognition, and deep learning. I use Python, PyTorch, Hugging Face Transformers, and NumPy for most of my experiments. My supervisor, Dr. Meera Nair, encouraged me to explore transformer architectures and develop systems that can understand human language. I am particularly interested in building intelligent applications that can extract useful information from audio recordings and convert unstructured conversations into structured data.",
+        "entities": [
+            {
+                "start": 20,
+                "end": 42,
+                "label": "DEGREE"
+            },
+            {
+                "start": 46,
+                "end": 87,
+                "label": "DEGREE"
+            },
+            {
+                "start": 93,
+                "end": 103,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 145,
+                "end": 168,
+                "label": "SKILLS"
+            },
+            {
+                "start": 230,
+                "end": 257,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 261,
+                "end": 270,
+                "label": "LOCATION"
+            },
+            {
+                "start": 318,
+                "end": 345,
+                "label": "SKILLS"
+            },
+            {
+                "start": 347,
+                "end": 365,
+                "label": "SKILLS"
+            },
+            {
+                "start": 371,
+                "end": 384,
+                "label": "SKILLS"
+            },
+            {
+                "start": 392,
+                "end": 398,
+                "label": "SKILLS"
+            },
+            {
+                "start": 400,
+                "end": 407,
+                "label": "SKILLS"
+            },
+            {
+                "start": 409,
+                "end": 434,
+                "label": "SKILLS"
+            },
+            {
+                "start": 440,
+                "end": 445,
+                "label": "SKILLS"
+            },
+            {
+                "start": 489,
+                "end": 503,
+                "label": "PERSON"
+            },
+            {
+                "start": 530,
+                "end": 555,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "real"
+    },
+    {
+        "audio": "audio_27.wav",
+        "text": "My name is Ananya Verma and I work as software engineer at Amazon in Pune.",
+        "entities": [
+            {
+                "start": 11,
+                "end": 23,
+                "label": "PERSON"
+            },
+            {
+                "start": 38,
+                "end": 55,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 59,
+                "end": 65,
+                "label": "ORG"
+            },
+            {
+                "start": 69,
+                "end": 73,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "real"
+    }
+]

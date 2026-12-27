@@ -1,0 +1,7222 @@
+[
+    {
+        "audio": "synthetic_001.wav",
+        "text": "Ananya Gupta studied MCA at Delhi University and knows Deep Learning and NLP",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 24,
+                "label": "DEGREE"
+            },
+            {
+                "start": 28,
+                "end": 44,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 55,
+                "end": 68,
+                "label": "SKILLS"
+            },
+            {
+                "start": 73,
+                "end": 76,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_002.wav",
+        "text": "Aarav Sharma completed Bachelor of Technology in Computer Science from Jadavpur University and lives in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 65,
+                "label": "DEGREE"
+            },
+            {
+                "start": 71,
+                "end": 90,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 104,
+                "end": 110,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_003.wav",
+        "text": "Kabir Khan completed BSc Statistics from VIT and lives in Noida",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 35,
+                "label": "DEGREE"
+            },
+            {
+                "start": 41,
+                "end": 44,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 58,
+                "end": 63,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_004.wav",
+        "text": "Google hired Aditya Kumar as a NLP engineer in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 43,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 47,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_005.wav",
+        "text": "Aisha Thomas is a NLP engineer at Oracle in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 30,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 34,
+                "end": 40,
+                "label": "ORG"
+            },
+            {
+                "start": 44,
+                "end": 50,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_006.wav",
+        "text": "Infosys hired Rohan Verma as a AI engineer in Gurgaon",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "ORG"
+            },
+            {
+                "start": 14,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 42,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 46,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_007.wav",
+        "text": "Meera Nair studied MCA at Manipal University and knows TensorFlow and Power BI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 22,
+                "label": "DEGREE"
+            },
+            {
+                "start": 26,
+                "end": 44,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 55,
+                "end": 65,
+                "label": "SKILLS"
+            },
+            {
+                "start": 70,
+                "end": 78,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_008.wav",
+        "text": "Sneha Kapoor is a AI engineer at Adobe in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 29,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 33,
+                "end": 38,
+                "label": "ORG"
+            },
+            {
+                "start": 42,
+                "end": 49,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_009.wav",
+        "text": "TCS hired Aditya Kumar as a machine learning engineer in Chennai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 22,
+                "label": "PERSON"
+            },
+            {
+                "start": 28,
+                "end": 53,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 57,
+                "end": 64,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_010.wav",
+        "text": "Kabir Khan studied MCA at Jadavpur University and knows Power BI and Power BI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 22,
+                "label": "DEGREE"
+            },
+            {
+                "start": 26,
+                "end": 45,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 56,
+                "end": 64,
+                "label": "SKILLS"
+            },
+            {
+                "start": 69,
+                "end": 77,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_011.wav",
+        "text": "Accenture hired Neha Reddy as a research scientist in Bangalore",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "ORG"
+            },
+            {
+                "start": 16,
+                "end": 26,
+                "label": "PERSON"
+            },
+            {
+                "start": 32,
+                "end": 50,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 54,
+                "end": 63,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_012.wav",
+        "text": "Riya Bose is a NLP engineer at Adobe in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "PERSON"
+            },
+            {
+                "start": 15,
+                "end": 27,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 31,
+                "end": 36,
+                "label": "ORG"
+            },
+            {
+                "start": 40,
+                "end": 46,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_013.wav",
+        "text": "Aisha Thomas is a business analyst at TCS in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 34,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 38,
+                "end": 41,
+                "label": "ORG"
+            },
+            {
+                "start": 45,
+                "end": 51,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_014.wav",
+        "text": "Karan Malhotra completed BTech in Mathematics from Manipal University and lives in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 45,
+                "label": "DEGREE"
+            },
+            {
+                "start": 51,
+                "end": 69,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 83,
+                "end": 89,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_015.wav",
+        "text": "Meera Nair is a deep learning engineer at Amazon in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 16,
+                "end": 38,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 42,
+                "end": 48,
+                "label": "ORG"
+            },
+            {
+                "start": 52,
+                "end": 58,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_016.wav",
+        "text": "Paytm hired Meera Nair as a AI engineer in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 22,
+                "label": "PERSON"
+            },
+            {
+                "start": 28,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 43,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_017.wav",
+        "text": "Priya Singh works as a software engineer and has experience in Hugging Face and NumPy and TensorFlow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 40,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 63,
+                "end": 75,
+                "label": "SKILLS"
+            },
+            {
+                "start": 80,
+                "end": 85,
+                "label": "SKILLS"
+            },
+            {
+                "start": 90,
+                "end": 100,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_018.wav",
+        "text": "Devansh Agarwal works as a NLP engineer and has experience in PyTorch and Computer Vision and C++",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 62,
+                "end": 69,
+                "label": "SKILLS"
+            },
+            {
+                "start": 74,
+                "end": 89,
+                "label": "SKILLS"
+            },
+            {
+                "start": 94,
+                "end": 97,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_019.wav",
+        "text": "Kabir Khan is a research scientist at Accenture in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 16,
+                "end": 34,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 38,
+                "end": 47,
+                "label": "ORG"
+            },
+            {
+                "start": 51,
+                "end": 61,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_020.wav",
+        "text": "Nikhil Joshi is a data engineer at Infosys in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 31,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 35,
+                "end": 42,
+                "label": "ORG"
+            },
+            {
+                "start": 46,
+                "end": 52,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_021.wav",
+        "text": "Rohan Verma studied MCA at University of Mumbai and knows NLP and PyTorch",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 23,
+                "label": "DEGREE"
+            },
+            {
+                "start": 27,
+                "end": 47,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 58,
+                "end": 61,
+                "label": "SKILLS"
+            },
+            {
+                "start": 66,
+                "end": 73,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_022.wav",
+        "text": "IBM hired Neha Reddy as a NLP engineer in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 20,
+                "label": "PERSON"
+            },
+            {
+                "start": 26,
+                "end": 38,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 42,
+                "end": 48,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_023.wav",
+        "text": "Pooja Mishra completed BTech in Mathematics from IIT Delhi and lives in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 43,
+                "label": "DEGREE"
+            },
+            {
+                "start": 49,
+                "end": 58,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 72,
+                "end": 79,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_024.wav",
+        "text": "Arjun Patel completed BSc Statistics from VIT and lives in Hyderabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 36,
+                "label": "DEGREE"
+            },
+            {
+                "start": 42,
+                "end": 45,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 59,
+                "end": 68,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_025.wav",
+        "text": "Priya Singh completed BTech in Mathematics from IIT Delhi and lives in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 42,
+                "label": "DEGREE"
+            },
+            {
+                "start": 48,
+                "end": 57,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 71,
+                "end": 78,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_026.wav",
+        "text": "Sneha Kapoor is a research scientist at IBM in Chennai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 36,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 40,
+                "end": 43,
+                "label": "ORG"
+            },
+            {
+                "start": 47,
+                "end": 54,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_027.wav",
+        "text": "Vikram Rao completed MTech in Artificial Intelligence from VIT and lives in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 53,
+                "label": "DEGREE"
+            },
+            {
+                "start": 59,
+                "end": 62,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 76,
+                "end": 80,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_028.wav",
+        "text": "Ishita Jain studied Bachelor of Technology in Computer Science at BHU and knows Hugging Face and SQL",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 62,
+                "label": "DEGREE"
+            },
+            {
+                "start": 66,
+                "end": 69,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 80,
+                "end": 92,
+                "label": "SKILLS"
+            },
+            {
+                "start": 97,
+                "end": 100,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_029.wav",
+        "text": "Rohan Verma is a software engineer at Google in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 17,
+                "end": 34,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 38,
+                "end": 44,
+                "label": "ORG"
+            },
+            {
+                "start": 48,
+                "end": 54,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_030.wav",
+        "text": "Nikhil Joshi works as a data engineer and has experience in Machine Learning and Generative AI and Pandas",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 37,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 60,
+                "end": 76,
+                "label": "SKILLS"
+            },
+            {
+                "start": 81,
+                "end": 94,
+                "label": "SKILLS"
+            },
+            {
+                "start": 99,
+                "end": 105,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_031.wav",
+        "text": "NVIDIA hired Karan Malhotra as a business analyst in Hyderabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 27,
+                "label": "PERSON"
+            },
+            {
+                "start": 33,
+                "end": 49,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 53,
+                "end": 62,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_032.wav",
+        "text": "Aditya Kumar studied Bachelor of Technology in Computer Science at BITS Pilani and knows Transformers and Machine Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 63,
+                "label": "DEGREE"
+            },
+            {
+                "start": 67,
+                "end": 78,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 89,
+                "end": 101,
+                "label": "SKILLS"
+            },
+            {
+                "start": 106,
+                "end": 122,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_033.wav",
+        "text": "Oracle hired Karan Malhotra as a business analyst in Bangalore",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 27,
+                "label": "PERSON"
+            },
+            {
+                "start": 33,
+                "end": 49,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 53,
+                "end": 62,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_034.wav",
+        "text": "Aisha Thomas completed Bachelor of Technology in Computer Science from Manipal University and lives in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 65,
+                "label": "DEGREE"
+            },
+            {
+                "start": 71,
+                "end": 89,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 103,
+                "end": 112,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_035.wav",
+        "text": "Karan Malhotra completed BSc Statistics from University of Mumbai and lives in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 39,
+                "label": "DEGREE"
+            },
+            {
+                "start": 45,
+                "end": 65,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 79,
+                "end": 85,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_036.wav",
+        "text": "Karan Malhotra is a AI engineer at IBM in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 31,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 35,
+                "end": 38,
+                "label": "ORG"
+            },
+            {
+                "start": 42,
+                "end": 48,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_037.wav",
+        "text": "Aditya Kumar is a AI engineer at Amazon in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 29,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 33,
+                "end": 39,
+                "label": "ORG"
+            },
+            {
+                "start": 43,
+                "end": 49,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_038.wav",
+        "text": "Flipkart hired Priya Singh as a software engineer in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "ORG"
+            },
+            {
+                "start": 15,
+                "end": 26,
+                "label": "PERSON"
+            },
+            {
+                "start": 32,
+                "end": 49,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 53,
+                "end": 63,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_039.wav",
+        "text": "Rahul Mehta works as a business analyst and has experience in PyTorch and Scikit Learn and Deep Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 62,
+                "end": 69,
+                "label": "SKILLS"
+            },
+            {
+                "start": 74,
+                "end": 86,
+                "label": "SKILLS"
+            },
+            {
+                "start": 91,
+                "end": 104,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_040.wav",
+        "text": "Aisha Thomas is a NLP engineer at Paytm in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 30,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 34,
+                "end": 39,
+                "label": "ORG"
+            },
+            {
+                "start": 43,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_041.wav",
+        "text": "Sneha Kapoor is a business analyst at Oracle in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 34,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 38,
+                "end": 44,
+                "label": "ORG"
+            },
+            {
+                "start": 48,
+                "end": 57,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_042.wav",
+        "text": "Vikram Rao completed MCA from Delhi University and lives in Patna",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 24,
+                "label": "DEGREE"
+            },
+            {
+                "start": 30,
+                "end": 46,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 60,
+                "end": 65,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_043.wav",
+        "text": "Neha Reddy works as a data analyst and has experience in Power BI and Machine Learning and Transformers",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 34,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 57,
+                "end": 65,
+                "label": "SKILLS"
+            },
+            {
+                "start": 70,
+                "end": 86,
+                "label": "SKILLS"
+            },
+            {
+                "start": 91,
+                "end": 103,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_044.wav",
+        "text": "Devansh Agarwal studied BE in Information Technology at IIT Delhi and knows Power BI and Deep Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 52,
+                "label": "DEGREE"
+            },
+            {
+                "start": 56,
+                "end": 65,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 76,
+                "end": 84,
+                "label": "SKILLS"
+            },
+            {
+                "start": 89,
+                "end": 102,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_045.wav",
+        "text": "Ananya Gupta studied BE in Information Technology at VIT and knows Pandas and Deep Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 49,
+                "label": "DEGREE"
+            },
+            {
+                "start": 53,
+                "end": 56,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 67,
+                "end": 73,
+                "label": "SKILLS"
+            },
+            {
+                "start": 78,
+                "end": 91,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_046.wav",
+        "text": "Rohan Verma studied MCA at BHU and knows Machine Learning and Statistics",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 23,
+                "label": "DEGREE"
+            },
+            {
+                "start": 27,
+                "end": 30,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 41,
+                "end": 57,
+                "label": "SKILLS"
+            },
+            {
+                "start": 62,
+                "end": 72,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_047.wav",
+        "text": "Ananya Gupta works as a AI engineer and has experience in Generative AI and Statistics and C++",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 35,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 58,
+                "end": 71,
+                "label": "SKILLS"
+            },
+            {
+                "start": 76,
+                "end": 86,
+                "label": "SKILLS"
+            },
+            {
+                "start": 91,
+                "end": 94,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_048.wav",
+        "text": "Aisha Thomas studied MSc Data Science at Manipal University and knows TensorFlow and Computer Vision",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DEGREE"
+            },
+            {
+                "start": 41,
+                "end": 59,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 70,
+                "end": 80,
+                "label": "SKILLS"
+            },
+            {
+                "start": 85,
+                "end": 100,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_049.wav",
+        "text": "Ishita Jain studied BE in Information Technology at BITS Pilani and knows Transformers and PyTorch",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 48,
+                "label": "DEGREE"
+            },
+            {
+                "start": 52,
+                "end": 63,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 74,
+                "end": 86,
+                "label": "SKILLS"
+            },
+            {
+                "start": 91,
+                "end": 98,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_050.wav",
+        "text": "Sneha Kapoor completed BE in Information Technology from IIT Bombay and lives in Gurgaon",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 51,
+                "label": "DEGREE"
+            },
+            {
+                "start": 57,
+                "end": 67,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 81,
+                "end": 88,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_051.wav",
+        "text": "Rahul Mehta studied BSc Mathematics at Anna University and knows Machine Learning and Generative AI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 35,
+                "label": "DEGREE"
+            },
+            {
+                "start": 39,
+                "end": 54,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 65,
+                "end": 81,
+                "label": "SKILLS"
+            },
+            {
+                "start": 86,
+                "end": 99,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_052.wav",
+        "text": "Vikram Rao completed BSc Statistics from Manipal University and lives in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 35,
+                "label": "DEGREE"
+            },
+            {
+                "start": 41,
+                "end": 59,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 73,
+                "end": 80,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_053.wav",
+        "text": "Flipkart hired Sneha Kapoor as a deep learning engineer in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "ORG"
+            },
+            {
+                "start": 15,
+                "end": 27,
+                "label": "PERSON"
+            },
+            {
+                "start": 33,
+                "end": 55,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 59,
+                "end": 65,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_054.wav",
+        "text": "Rahul Mehta completed BE in Information Technology from BITS Pilani and lives in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 50,
+                "label": "DEGREE"
+            },
+            {
+                "start": 56,
+                "end": 67,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 81,
+                "end": 87,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_055.wav",
+        "text": "TCS hired Sanya Das as a data analyst in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 19,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 37,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 41,
+                "end": 48,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_056.wav",
+        "text": "Priya Singh completed MTech in Artificial Intelligence from BHU and lives in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 54,
+                "label": "DEGREE"
+            },
+            {
+                "start": 60,
+                "end": 63,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 77,
+                "end": 86,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_057.wav",
+        "text": "Rahul Mehta studied MCA at IIT Bombay and knows Transformers and Transformers",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 23,
+                "label": "DEGREE"
+            },
+            {
+                "start": 27,
+                "end": 37,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 48,
+                "end": 60,
+                "label": "SKILLS"
+            },
+            {
+                "start": 65,
+                "end": 77,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_058.wav",
+        "text": "Rohan Verma is a NLP engineer at Paytm in Hyderabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 17,
+                "end": 29,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 33,
+                "end": 38,
+                "label": "ORG"
+            },
+            {
+                "start": 42,
+                "end": 51,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_059.wav",
+        "text": "Meera Nair completed MSc Data Science from Jadavpur University and lives in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DEGREE"
+            },
+            {
+                "start": 43,
+                "end": 62,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 76,
+                "end": 80,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_060.wav",
+        "text": "Karan Malhotra completed MSc Data Science from BHU and lives in Chennai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 41,
+                "label": "DEGREE"
+            },
+            {
+                "start": 47,
+                "end": 50,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 64,
+                "end": 71,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_061.wav",
+        "text": "Riya Bose completed Bachelor of Technology in Computer Science from IIT Bombay and lives in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 62,
+                "label": "DEGREE"
+            },
+            {
+                "start": 68,
+                "end": 78,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 92,
+                "end": 98,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_062.wav",
+        "text": "Rohan Verma works as a business analyst and has experience in Statistics and Transformers and C++",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 62,
+                "end": 72,
+                "label": "SKILLS"
+            },
+            {
+                "start": 77,
+                "end": 89,
+                "label": "SKILLS"
+            },
+            {
+                "start": 94,
+                "end": 97,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_063.wav",
+        "text": "Pooja Mishra completed BSc Mathematics from IIT Delhi and lives in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 38,
+                "label": "DEGREE"
+            },
+            {
+                "start": 44,
+                "end": 53,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 67,
+                "end": 71,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_064.wav",
+        "text": "Priya Singh completed Bachelor of Technology in Computer Science from Delhi University and lives in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 64,
+                "label": "DEGREE"
+            },
+            {
+                "start": 70,
+                "end": 86,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 100,
+                "end": 106,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_065.wav",
+        "text": "Rahul Mehta studied MCA at BITS Pilani and knows TensorFlow and TensorFlow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 23,
+                "label": "DEGREE"
+            },
+            {
+                "start": 27,
+                "end": 38,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 49,
+                "end": 59,
+                "label": "SKILLS"
+            },
+            {
+                "start": 64,
+                "end": 74,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_066.wav",
+        "text": "Ananya Gupta studied MTech in Artificial Intelligence at IIT Bombay and knows Computer Vision and Python",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 53,
+                "label": "DEGREE"
+            },
+            {
+                "start": 57,
+                "end": 67,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 78,
+                "end": 93,
+                "label": "SKILLS"
+            },
+            {
+                "start": 98,
+                "end": 104,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_067.wav",
+        "text": "Vikram Rao works as a machine learning engineer and has experience in Computer Vision and Deep Learning and SQL",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 47,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 70,
+                "end": 85,
+                "label": "SKILLS"
+            },
+            {
+                "start": 90,
+                "end": 103,
+                "label": "SKILLS"
+            },
+            {
+                "start": 108,
+                "end": 111,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_068.wav",
+        "text": "NVIDIA hired Aisha Thomas as a business analyst in Chennai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 47,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 51,
+                "end": 58,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_069.wav",
+        "text": "Ananya Gupta studied BSc Statistics at VIT and knows Power BI and Pandas",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 35,
+                "label": "DEGREE"
+            },
+            {
+                "start": 39,
+                "end": 42,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 53,
+                "end": 61,
+                "label": "SKILLS"
+            },
+            {
+                "start": 66,
+                "end": 72,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_070.wav",
+        "text": "Paytm hired Kabir Khan as a data engineer in Chennai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 22,
+                "label": "PERSON"
+            },
+            {
+                "start": 28,
+                "end": 41,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 45,
+                "end": 52,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_071.wav",
+        "text": "Neha Reddy completed MSc Data Science from BHU and lives in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DEGREE"
+            },
+            {
+                "start": 43,
+                "end": 46,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 60,
+                "end": 66,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_072.wav",
+        "text": "Sanya Das studied BE in Information Technology at University of Mumbai and knows Power BI and Power BI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 46,
+                "label": "DEGREE"
+            },
+            {
+                "start": 50,
+                "end": 70,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 81,
+                "end": 89,
+                "label": "SKILLS"
+            },
+            {
+                "start": 94,
+                "end": 102,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_073.wav",
+        "text": "Neha Reddy is a research scientist at Adobe in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 16,
+                "end": 34,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 38,
+                "end": 43,
+                "label": "ORG"
+            },
+            {
+                "start": 47,
+                "end": 56,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_074.wav",
+        "text": "Ishita Jain studied MTech in Artificial Intelligence at Manipal University and knows Hugging Face and Java",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 52,
+                "label": "DEGREE"
+            },
+            {
+                "start": 56,
+                "end": 74,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 85,
+                "end": 97,
+                "label": "SKILLS"
+            },
+            {
+                "start": 102,
+                "end": 106,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_075.wav",
+        "text": "Pooja Mishra completed BE in Information Technology from BITS Pilani and lives in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 51,
+                "label": "DEGREE"
+            },
+            {
+                "start": 57,
+                "end": 68,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 82,
+                "end": 91,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_076.wav",
+        "text": "Infosys hired Ananya Gupta as a business analyst in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "ORG"
+            },
+            {
+                "start": 14,
+                "end": 26,
+                "label": "PERSON"
+            },
+            {
+                "start": 32,
+                "end": 48,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 52,
+                "end": 61,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_077.wav",
+        "text": "Karan Malhotra works as a deep learning engineer and has experience in PyTorch and Computer Vision and Scikit Learn",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 26,
+                "end": 48,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 71,
+                "end": 78,
+                "label": "SKILLS"
+            },
+            {
+                "start": 83,
+                "end": 98,
+                "label": "SKILLS"
+            },
+            {
+                "start": 103,
+                "end": 115,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_078.wav",
+        "text": "Sneha Kapoor completed BSc Statistics from University of Mumbai and lives in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 37,
+                "label": "DEGREE"
+            },
+            {
+                "start": 43,
+                "end": 63,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 77,
+                "end": 81,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_079.wav",
+        "text": "Sanya Das completed MTech in Artificial Intelligence from BITS Pilani and lives in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 52,
+                "label": "DEGREE"
+            },
+            {
+                "start": 58,
+                "end": 69,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 83,
+                "end": 89,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_080.wav",
+        "text": "Rohan Verma studied BTech in Mathematics at IIT Bombay and knows Machine Learning and Machine Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 40,
+                "label": "DEGREE"
+            },
+            {
+                "start": 44,
+                "end": 54,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 65,
+                "end": 81,
+                "label": "SKILLS"
+            },
+            {
+                "start": 86,
+                "end": 102,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_081.wav",
+        "text": "Rohan Verma studied MTech in Artificial Intelligence at IIT Bombay and knows Generative AI and Generative AI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 52,
+                "label": "DEGREE"
+            },
+            {
+                "start": 56,
+                "end": 66,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 77,
+                "end": 90,
+                "label": "SKILLS"
+            },
+            {
+                "start": 95,
+                "end": 108,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_082.wav",
+        "text": "Neha Reddy studied BSc Mathematics at BITS Pilani and knows Transformers and Computer Vision",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 34,
+                "label": "DEGREE"
+            },
+            {
+                "start": 38,
+                "end": 49,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 60,
+                "end": 72,
+                "label": "SKILLS"
+            },
+            {
+                "start": 77,
+                "end": 92,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_083.wav",
+        "text": "Riya Bose completed MCA from University of Mumbai and lives in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 23,
+                "label": "DEGREE"
+            },
+            {
+                "start": 29,
+                "end": 49,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 63,
+                "end": 72,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_084.wav",
+        "text": "Aisha Thomas completed MSc Data Science from BITS Pilani and lives in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 39,
+                "label": "DEGREE"
+            },
+            {
+                "start": 45,
+                "end": 56,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 70,
+                "end": 76,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_085.wav",
+        "text": "TCS hired Ishita Jain as a research scientist in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 21,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 45,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 49,
+                "end": 58,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_086.wav",
+        "text": "Ananya Gupta works as a software engineer and has experience in Machine Learning and SQL and TensorFlow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 41,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 64,
+                "end": 80,
+                "label": "SKILLS"
+            },
+            {
+                "start": 85,
+                "end": 88,
+                "label": "SKILLS"
+            },
+            {
+                "start": 93,
+                "end": 103,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_087.wav",
+        "text": "Paytm hired Riya Bose as a data engineer in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 21,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 40,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 44,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_088.wav",
+        "text": "Karan Malhotra studied BSc Mathematics at IIT Bombay and knows Generative AI and SQL",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 38,
+                "label": "DEGREE"
+            },
+            {
+                "start": 42,
+                "end": 52,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 63,
+                "end": 76,
+                "label": "SKILLS"
+            },
+            {
+                "start": 81,
+                "end": 84,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_089.wav",
+        "text": "NVIDIA hired Priya Singh as a data engineer in Hyderabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 24,
+                "label": "PERSON"
+            },
+            {
+                "start": 30,
+                "end": 43,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 47,
+                "end": 56,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_090.wav",
+        "text": "IBM hired Devansh Agarwal as a AI engineer in Gurgaon",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 42,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 46,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_091.wav",
+        "text": "Meera Nair works as a business analyst and has experience in Statistics and Generative AI and Hugging Face",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 38,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 61,
+                "end": 71,
+                "label": "SKILLS"
+            },
+            {
+                "start": 76,
+                "end": 89,
+                "label": "SKILLS"
+            },
+            {
+                "start": 94,
+                "end": 106,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_092.wav",
+        "text": "Vikram Rao works as a deep learning engineer and has experience in Machine Learning and Statistics and Power BI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 44,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 67,
+                "end": 83,
+                "label": "SKILLS"
+            },
+            {
+                "start": 88,
+                "end": 98,
+                "label": "SKILLS"
+            },
+            {
+                "start": 103,
+                "end": 111,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_093.wav",
+        "text": "Ananya Gupta is a deep learning engineer at Adobe in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 40,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 44,
+                "end": 49,
+                "label": "ORG"
+            },
+            {
+                "start": 53,
+                "end": 59,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_094.wav",
+        "text": "Arjun Patel works as a data engineer and has experience in LangChain and SQL and PyTorch",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 36,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 59,
+                "end": 68,
+                "label": "SKILLS"
+            },
+            {
+                "start": 73,
+                "end": 76,
+                "label": "SKILLS"
+            },
+            {
+                "start": 81,
+                "end": 88,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_095.wav",
+        "text": "Aisha Thomas completed BSc Mathematics from BITS Pilani and lives in Bangalore",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 38,
+                "label": "DEGREE"
+            },
+            {
+                "start": 44,
+                "end": 55,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 69,
+                "end": 78,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_096.wav",
+        "text": "Ishita Jain is a deep learning engineer at Microsoft in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 17,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 43,
+                "end": 52,
+                "label": "ORG"
+            },
+            {
+                "start": 56,
+                "end": 62,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_097.wav",
+        "text": "Oracle hired Rahul Mehta as a AI engineer in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 24,
+                "label": "PERSON"
+            },
+            {
+                "start": 30,
+                "end": 41,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 45,
+                "end": 52,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_098.wav",
+        "text": "Aisha Thomas studied BSc Statistics at IIT Bombay and knows Generative AI and Power BI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 35,
+                "label": "DEGREE"
+            },
+            {
+                "start": 39,
+                "end": 49,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 60,
+                "end": 73,
+                "label": "SKILLS"
+            },
+            {
+                "start": 78,
+                "end": 86,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_099.wav",
+        "text": "Ishita Jain works as a data engineer and has experience in LangChain and NumPy and Hugging Face",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 36,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 59,
+                "end": 68,
+                "label": "SKILLS"
+            },
+            {
+                "start": 73,
+                "end": 78,
+                "label": "SKILLS"
+            },
+            {
+                "start": 83,
+                "end": 95,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_100.wav",
+        "text": "Aditya Kumar studied MSc Data Science at BITS Pilani and knows PyTorch and Statistics",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DEGREE"
+            },
+            {
+                "start": 41,
+                "end": 52,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 63,
+                "end": 70,
+                "label": "SKILLS"
+            },
+            {
+                "start": 75,
+                "end": 85,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_101.wav",
+        "text": "Pooja Mishra completed MSc Data Science from VIT and lives in Delhi",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 39,
+                "label": "DEGREE"
+            },
+            {
+                "start": 45,
+                "end": 48,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 62,
+                "end": 67,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_102.wav",
+        "text": "Devansh Agarwal completed BSc Mathematics from IIT Bombay and lives in Noida",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "PERSON"
+            },
+            {
+                "start": 26,
+                "end": 41,
+                "label": "DEGREE"
+            },
+            {
+                "start": 47,
+                "end": 57,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 71,
+                "end": 76,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_103.wav",
+        "text": "Pooja Mishra is a software engineer at NVIDIA in Patna",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 35,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 39,
+                "end": 45,
+                "label": "ORG"
+            },
+            {
+                "start": 49,
+                "end": 54,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_104.wav",
+        "text": "Aditya Kumar studied MSc Data Science at BHU and knows Hugging Face and Hugging Face",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 37,
+                "label": "DEGREE"
+            },
+            {
+                "start": 41,
+                "end": 44,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 55,
+                "end": 67,
+                "label": "SKILLS"
+            },
+            {
+                "start": 72,
+                "end": 84,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_105.wav",
+        "text": "Ishita Jain works as a machine learning engineer and has experience in Deep Learning and LangChain and TensorFlow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 48,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 71,
+                "end": 84,
+                "label": "SKILLS"
+            },
+            {
+                "start": 89,
+                "end": 98,
+                "label": "SKILLS"
+            },
+            {
+                "start": 103,
+                "end": 113,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_106.wav",
+        "text": "Aarav Sharma completed MTech in Artificial Intelligence from BHU and lives in Delhi",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 55,
+                "label": "DEGREE"
+            },
+            {
+                "start": 61,
+                "end": 64,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 78,
+                "end": 83,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_107.wav",
+        "text": "Deloitte hired Devansh Agarwal as a software engineer in Chennai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "ORG"
+            },
+            {
+                "start": 15,
+                "end": 30,
+                "label": "PERSON"
+            },
+            {
+                "start": 36,
+                "end": 53,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 57,
+                "end": 64,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_108.wav",
+        "text": "Nikhil Joshi works as a research scientist and has experience in Power BI and Python and LangChain",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 42,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 65,
+                "end": 73,
+                "label": "SKILLS"
+            },
+            {
+                "start": 78,
+                "end": 84,
+                "label": "SKILLS"
+            },
+            {
+                "start": 89,
+                "end": 98,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_109.wav",
+        "text": "Google hired Aisha Thomas as a research scientist in Bangalore",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 49,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 53,
+                "end": 62,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_110.wav",
+        "text": "Ishita Jain works as a research scientist and has experience in C++ and Java and Computer Vision",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 41,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 64,
+                "end": 67,
+                "label": "SKILLS"
+            },
+            {
+                "start": 72,
+                "end": 76,
+                "label": "SKILLS"
+            },
+            {
+                "start": 81,
+                "end": 96,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_111.wav",
+        "text": "Aarav Sharma works as a NLP engineer and has experience in Transformers and SQL and Hugging Face",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 36,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 59,
+                "end": 71,
+                "label": "SKILLS"
+            },
+            {
+                "start": 76,
+                "end": 79,
+                "label": "SKILLS"
+            },
+            {
+                "start": 84,
+                "end": 96,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_112.wav",
+        "text": "Neha Reddy is a business analyst at Zoho in Noida",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 16,
+                "end": 32,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 36,
+                "end": 40,
+                "label": "ORG"
+            },
+            {
+                "start": 44,
+                "end": 49,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_113.wav",
+        "text": "Rohan Verma works as a research scientist and has experience in Java and NLP and Machine Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 41,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 64,
+                "end": 68,
+                "label": "SKILLS"
+            },
+            {
+                "start": 73,
+                "end": 76,
+                "label": "SKILLS"
+            },
+            {
+                "start": 81,
+                "end": 97,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_114.wav",
+        "text": "Aditya Kumar studied MCA at NIT Trichy and knows Java and NumPy",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 24,
+                "label": "DEGREE"
+            },
+            {
+                "start": 28,
+                "end": 38,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 49,
+                "end": 53,
+                "label": "SKILLS"
+            },
+            {
+                "start": 58,
+                "end": 63,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_115.wav",
+        "text": "Karan Malhotra completed MTech in Artificial Intelligence from BHU and lives in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 57,
+                "label": "DEGREE"
+            },
+            {
+                "start": 63,
+                "end": 66,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 80,
+                "end": 90,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_116.wav",
+        "text": "Neha Reddy studied BE in Information Technology at IIT Bombay and knows C++ and Python",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 47,
+                "label": "DEGREE"
+            },
+            {
+                "start": 51,
+                "end": 61,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 72,
+                "end": 75,
+                "label": "SKILLS"
+            },
+            {
+                "start": 80,
+                "end": 86,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_117.wav",
+        "text": "Flipkart hired Meera Nair as a AI engineer in Gurgaon",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "ORG"
+            },
+            {
+                "start": 15,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 42,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 46,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_118.wav",
+        "text": "Aarav Sharma works as a deep learning engineer and has experience in Scikit Learn and Machine Learning and LangChain",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 46,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 69,
+                "end": 81,
+                "label": "SKILLS"
+            },
+            {
+                "start": 86,
+                "end": 102,
+                "label": "SKILLS"
+            },
+            {
+                "start": 107,
+                "end": 116,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_119.wav",
+        "text": "Pooja Mishra completed Bachelor of Technology in Computer Science from University of Mumbai and lives in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 65,
+                "label": "DEGREE"
+            },
+            {
+                "start": 71,
+                "end": 91,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 105,
+                "end": 111,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_120.wav",
+        "text": "Adobe hired Aisha Thomas as a research scientist in Bangalore",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 24,
+                "label": "PERSON"
+            },
+            {
+                "start": 30,
+                "end": 48,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 52,
+                "end": 61,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_121.wav",
+        "text": "IBM hired Ananya Gupta as a data engineer in Patna",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 22,
+                "label": "PERSON"
+            },
+            {
+                "start": 28,
+                "end": 41,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 45,
+                "end": 50,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_122.wav",
+        "text": "Kabir Khan is a business analyst at Paytm in Hyderabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 16,
+                "end": 32,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 36,
+                "end": 41,
+                "label": "ORG"
+            },
+            {
+                "start": 45,
+                "end": 54,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_123.wav",
+        "text": "Vikram Rao works as a machine learning engineer and has experience in PyTorch and Python and SQL",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 47,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 70,
+                "end": 77,
+                "label": "SKILLS"
+            },
+            {
+                "start": 82,
+                "end": 88,
+                "label": "SKILLS"
+            },
+            {
+                "start": 93,
+                "end": 96,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_124.wav",
+        "text": "Neha Reddy completed MCA from IIT Bombay and lives in Bangalore",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 24,
+                "label": "DEGREE"
+            },
+            {
+                "start": 30,
+                "end": 40,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 54,
+                "end": 63,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_125.wav",
+        "text": "Aditya Kumar completed Bachelor of Technology in Computer Science from University of Mumbai and lives in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 65,
+                "label": "DEGREE"
+            },
+            {
+                "start": 71,
+                "end": 91,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 105,
+                "end": 111,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_126.wav",
+        "text": "Ananya Gupta is a data scientist at Paytm in Gurgaon",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 32,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 36,
+                "end": 41,
+                "label": "ORG"
+            },
+            {
+                "start": 45,
+                "end": 52,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_127.wav",
+        "text": "Microsoft hired Sneha Kapoor as a software engineer in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "ORG"
+            },
+            {
+                "start": 16,
+                "end": 28,
+                "label": "PERSON"
+            },
+            {
+                "start": 34,
+                "end": 51,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 55,
+                "end": 59,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_128.wav",
+        "text": "Meera Nair works as a machine learning engineer and has experience in Scikit Learn and SQL and Pandas",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 47,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 70,
+                "end": 82,
+                "label": "SKILLS"
+            },
+            {
+                "start": 87,
+                "end": 90,
+                "label": "SKILLS"
+            },
+            {
+                "start": 95,
+                "end": 101,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_129.wav",
+        "text": "Microsoft hired Kabir Khan as a data scientist in Gurgaon",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "ORG"
+            },
+            {
+                "start": 16,
+                "end": 26,
+                "label": "PERSON"
+            },
+            {
+                "start": 32,
+                "end": 46,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 50,
+                "end": 57,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_130.wav",
+        "text": "Google hired Priya Singh as a business analyst in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 24,
+                "label": "PERSON"
+            },
+            {
+                "start": 30,
+                "end": 46,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 50,
+                "end": 60,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_131.wav",
+        "text": "TCS hired Riya Bose as a research scientist in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 19,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 43,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 47,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_132.wav",
+        "text": "Kabir Khan works as a NLP engineer and has experience in C++ and Generative AI and Deep Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 34,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 57,
+                "end": 60,
+                "label": "SKILLS"
+            },
+            {
+                "start": 65,
+                "end": 78,
+                "label": "SKILLS"
+            },
+            {
+                "start": 83,
+                "end": 96,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_133.wav",
+        "text": "Pooja Mishra is a AI engineer at NVIDIA in Kolkata",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 29,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 33,
+                "end": 39,
+                "label": "ORG"
+            },
+            {
+                "start": 43,
+                "end": 50,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_134.wav",
+        "text": "Priya Singh is a business analyst at Google in Chennai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 17,
+                "end": 33,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 37,
+                "end": 43,
+                "label": "ORG"
+            },
+            {
+                "start": 47,
+                "end": 54,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_135.wav",
+        "text": "Pooja Mishra studied Bachelor of Technology in Computer Science at University of Mumbai and knows Deep Learning and Computer Vision",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 63,
+                "label": "DEGREE"
+            },
+            {
+                "start": 67,
+                "end": 87,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 98,
+                "end": 111,
+                "label": "SKILLS"
+            },
+            {
+                "start": 116,
+                "end": 131,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_136.wav",
+        "text": "Rahul Mehta works as a data analyst and has experience in NumPy and Java and Deep Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 35,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 58,
+                "end": 63,
+                "label": "SKILLS"
+            },
+            {
+                "start": 68,
+                "end": 72,
+                "label": "SKILLS"
+            },
+            {
+                "start": 77,
+                "end": 90,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_137.wav",
+        "text": "Nikhil Joshi works as a NLP engineer and has experience in Power BI and Python and TensorFlow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 36,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 59,
+                "end": 67,
+                "label": "SKILLS"
+            },
+            {
+                "start": 72,
+                "end": 78,
+                "label": "SKILLS"
+            },
+            {
+                "start": 83,
+                "end": 93,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_138.wav",
+        "text": "Ishita Jain completed Bachelor of Technology in Computer Science from NIT Trichy and lives in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 64,
+                "label": "DEGREE"
+            },
+            {
+                "start": 70,
+                "end": 80,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 94,
+                "end": 104,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_139.wav",
+        "text": "Aarav Sharma completed MCA from VIT and lives in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 26,
+                "label": "DEGREE"
+            },
+            {
+                "start": 32,
+                "end": 35,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 49,
+                "end": 55,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_140.wav",
+        "text": "Meera Nair is a business analyst at Flipkart in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 16,
+                "end": 32,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 36,
+                "end": 44,
+                "label": "ORG"
+            },
+            {
+                "start": 48,
+                "end": 52,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_141.wav",
+        "text": "Karan Malhotra completed BSc Mathematics from Anna University and lives in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 40,
+                "label": "DEGREE"
+            },
+            {
+                "start": 46,
+                "end": 61,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 75,
+                "end": 82,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_142.wav",
+        "text": "Devansh Agarwal works as a NLP engineer and has experience in Transformers and Hugging Face and Pandas",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 62,
+                "end": 74,
+                "label": "SKILLS"
+            },
+            {
+                "start": 79,
+                "end": 91,
+                "label": "SKILLS"
+            },
+            {
+                "start": 96,
+                "end": 102,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_143.wav",
+        "text": "Rohan Verma completed Bachelor of Technology in Computer Science from IIT Delhi and lives in Hyderabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 64,
+                "label": "DEGREE"
+            },
+            {
+                "start": 70,
+                "end": 79,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 93,
+                "end": 102,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_144.wav",
+        "text": "Wipro hired Karan Malhotra as a machine learning engineer in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 26,
+                "label": "PERSON"
+            },
+            {
+                "start": 32,
+                "end": 57,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 61,
+                "end": 65,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_145.wav",
+        "text": "Aisha Thomas is a deep learning engineer at Infosys in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 40,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 44,
+                "end": 51,
+                "label": "ORG"
+            },
+            {
+                "start": 55,
+                "end": 64,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_146.wav",
+        "text": "Kabir Khan is a business analyst at Google in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 16,
+                "end": 32,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 36,
+                "end": 42,
+                "label": "ORG"
+            },
+            {
+                "start": 46,
+                "end": 56,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_147.wav",
+        "text": "Vikram Rao completed BSc Mathematics from BHU and lives in Delhi",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 36,
+                "label": "DEGREE"
+            },
+            {
+                "start": 42,
+                "end": 45,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 59,
+                "end": 64,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_148.wav",
+        "text": "Pooja Mishra works as a deep learning engineer and has experience in Computer Vision and Statistics and Scikit Learn",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 46,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 69,
+                "end": 84,
+                "label": "SKILLS"
+            },
+            {
+                "start": 89,
+                "end": 99,
+                "label": "SKILLS"
+            },
+            {
+                "start": 104,
+                "end": 116,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_149.wav",
+        "text": "Sneha Kapoor is a machine learning engineer at Accenture in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 43,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 47,
+                "end": 56,
+                "label": "ORG"
+            },
+            {
+                "start": 60,
+                "end": 66,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_150.wav",
+        "text": "Infosys hired Rahul Mehta as a software engineer in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 7,
+                "label": "ORG"
+            },
+            {
+                "start": 14,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 48,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 52,
+                "end": 56,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_151.wav",
+        "text": "Nikhil Joshi is a research scientist at Deloitte in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 36,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 40,
+                "end": 48,
+                "label": "ORG"
+            },
+            {
+                "start": 52,
+                "end": 58,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_152.wav",
+        "text": "Sanya Das is a AI engineer at NVIDIA in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "PERSON"
+            },
+            {
+                "start": 15,
+                "end": 26,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 30,
+                "end": 36,
+                "label": "ORG"
+            },
+            {
+                "start": 40,
+                "end": 47,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_153.wav",
+        "text": "Ishita Jain studied Bachelor of Technology in Computer Science at BHU and knows NumPy and NumPy",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 62,
+                "label": "DEGREE"
+            },
+            {
+                "start": 66,
+                "end": 69,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 80,
+                "end": 85,
+                "label": "SKILLS"
+            },
+            {
+                "start": 90,
+                "end": 95,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_154.wav",
+        "text": "Vikram Rao studied Bachelor of Technology in Computer Science at BITS Pilani and knows PyTorch and Statistics",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 61,
+                "label": "DEGREE"
+            },
+            {
+                "start": 65,
+                "end": 76,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 87,
+                "end": 94,
+                "label": "SKILLS"
+            },
+            {
+                "start": 99,
+                "end": 109,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_155.wav",
+        "text": "Rahul Mehta completed BE in Information Technology from IIT Bombay and lives in Delhi",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 50,
+                "label": "DEGREE"
+            },
+            {
+                "start": 56,
+                "end": 66,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 80,
+                "end": 85,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_156.wav",
+        "text": "Accenture hired Kabir Khan as a deep learning engineer in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "ORG"
+            },
+            {
+                "start": 16,
+                "end": 26,
+                "label": "PERSON"
+            },
+            {
+                "start": 32,
+                "end": 54,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 58,
+                "end": 65,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_157.wav",
+        "text": "Aditya Kumar works as a data scientist and has experience in Statistics and Deep Learning and C++",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 38,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 61,
+                "end": 71,
+                "label": "SKILLS"
+            },
+            {
+                "start": 76,
+                "end": 89,
+                "label": "SKILLS"
+            },
+            {
+                "start": 94,
+                "end": 97,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_158.wav",
+        "text": "Karan Malhotra works as a data engineer and has experience in Machine Learning and NLP and Java",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 26,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 62,
+                "end": 78,
+                "label": "SKILLS"
+            },
+            {
+                "start": 83,
+                "end": 86,
+                "label": "SKILLS"
+            },
+            {
+                "start": 91,
+                "end": 95,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_159.wav",
+        "text": "Vikram Rao studied MTech in Artificial Intelligence at Jadavpur University and knows C++ and NLP",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 51,
+                "label": "DEGREE"
+            },
+            {
+                "start": 55,
+                "end": 74,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 85,
+                "end": 88,
+                "label": "SKILLS"
+            },
+            {
+                "start": 93,
+                "end": 96,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_160.wav",
+        "text": "Wipro hired Pooja Mishra as a data scientist in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 24,
+                "label": "PERSON"
+            },
+            {
+                "start": 30,
+                "end": 44,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 48,
+                "end": 54,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_161.wav",
+        "text": "Arjun Patel is a software engineer at Amazon in Hyderabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 17,
+                "end": 34,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 38,
+                "end": 44,
+                "label": "ORG"
+            },
+            {
+                "start": 48,
+                "end": 57,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_162.wav",
+        "text": "Aditya Kumar completed BSc Statistics from Anna University and lives in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 37,
+                "label": "DEGREE"
+            },
+            {
+                "start": 43,
+                "end": 58,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 72,
+                "end": 82,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_163.wav",
+        "text": "Oracle hired Riya Bose as a software engineer in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 22,
+                "label": "PERSON"
+            },
+            {
+                "start": 28,
+                "end": 45,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 49,
+                "end": 55,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_164.wav",
+        "text": "Riya Bose completed MCA from Jadavpur University and lives in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 23,
+                "label": "DEGREE"
+            },
+            {
+                "start": 29,
+                "end": 48,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 62,
+                "end": 66,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_165.wav",
+        "text": "Deloitte hired Meera Nair as a research scientist in Gurgaon",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "ORG"
+            },
+            {
+                "start": 15,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 49,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 53,
+                "end": 60,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_166.wav",
+        "text": "Sneha Kapoor studied BSc Statistics at University of Mumbai and knows SQL and Java",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 35,
+                "label": "DEGREE"
+            },
+            {
+                "start": 39,
+                "end": 59,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 70,
+                "end": 73,
+                "label": "SKILLS"
+            },
+            {
+                "start": 78,
+                "end": 82,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_167.wav",
+        "text": "Devansh Agarwal completed BTech in Mathematics from NIT Trichy and lives in Patna",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "PERSON"
+            },
+            {
+                "start": 26,
+                "end": 46,
+                "label": "DEGREE"
+            },
+            {
+                "start": 52,
+                "end": 62,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 76,
+                "end": 81,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_168.wav",
+        "text": "Oracle hired Pooja Mishra as a data analyst in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 43,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 47,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_169.wav",
+        "text": "Devansh Agarwal is a NLP engineer at Infosys in Kolkata",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 33,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 37,
+                "end": 44,
+                "label": "ORG"
+            },
+            {
+                "start": 48,
+                "end": 55,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_170.wav",
+        "text": "Amazon hired Aditya Kumar as a software engineer in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 48,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 52,
+                "end": 58,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_171.wav",
+        "text": "Oracle hired Riya Bose as a machine learning engineer in Delhi",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 22,
+                "label": "PERSON"
+            },
+            {
+                "start": 28,
+                "end": 53,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 57,
+                "end": 62,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_172.wav",
+        "text": "Ananya Gupta studied MTech in Artificial Intelligence at IIT Bombay and knows Scikit Learn and SQL",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 53,
+                "label": "DEGREE"
+            },
+            {
+                "start": 57,
+                "end": 67,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 78,
+                "end": 90,
+                "label": "SKILLS"
+            },
+            {
+                "start": 95,
+                "end": 98,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_173.wav",
+        "text": "Ananya Gupta works as a research scientist and has experience in Pandas and Scikit Learn and NLP",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 42,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 65,
+                "end": 71,
+                "label": "SKILLS"
+            },
+            {
+                "start": 76,
+                "end": 88,
+                "label": "SKILLS"
+            },
+            {
+                "start": 93,
+                "end": 96,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_174.wav",
+        "text": "Pooja Mishra studied MCA at Anna University and knows TensorFlow and Generative AI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 24,
+                "label": "DEGREE"
+            },
+            {
+                "start": 28,
+                "end": 43,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 54,
+                "end": 64,
+                "label": "SKILLS"
+            },
+            {
+                "start": 69,
+                "end": 82,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_175.wav",
+        "text": "Devansh Agarwal works as a deep learning engineer and has experience in Hugging Face and SQL and C++",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 49,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 72,
+                "end": 84,
+                "label": "SKILLS"
+            },
+            {
+                "start": 89,
+                "end": 92,
+                "label": "SKILLS"
+            },
+            {
+                "start": 97,
+                "end": 100,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_176.wav",
+        "text": "Karan Malhotra completed BTech in Mathematics from BHU and lives in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 45,
+                "label": "DEGREE"
+            },
+            {
+                "start": 51,
+                "end": 54,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 68,
+                "end": 77,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_177.wav",
+        "text": "Rohan Verma completed BSc Statistics from Manipal University and lives in Kolkata",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 36,
+                "label": "DEGREE"
+            },
+            {
+                "start": 42,
+                "end": 60,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 74,
+                "end": 81,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_178.wav",
+        "text": "Priya Singh is a research scientist at Zoho in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 17,
+                "end": 35,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 39,
+                "end": 43,
+                "label": "ORG"
+            },
+            {
+                "start": 47,
+                "end": 56,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_179.wav",
+        "text": "Aditya Kumar completed MSc Data Science from Jadavpur University and lives in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 39,
+                "label": "DEGREE"
+            },
+            {
+                "start": 45,
+                "end": 64,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 78,
+                "end": 88,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_180.wav",
+        "text": "Paytm hired Ishita Jain as a data scientist in Kolkata",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 23,
+                "label": "PERSON"
+            },
+            {
+                "start": 29,
+                "end": 43,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 47,
+                "end": 54,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_181.wav",
+        "text": "Kabir Khan works as a business analyst and has experience in Hugging Face and Java and Pandas",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 38,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 61,
+                "end": 73,
+                "label": "SKILLS"
+            },
+            {
+                "start": 78,
+                "end": 82,
+                "label": "SKILLS"
+            },
+            {
+                "start": 87,
+                "end": 93,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_182.wav",
+        "text": "Priya Singh works as a machine learning engineer and has experience in TensorFlow and NumPy and Computer Vision",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 48,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 71,
+                "end": 81,
+                "label": "SKILLS"
+            },
+            {
+                "start": 86,
+                "end": 91,
+                "label": "SKILLS"
+            },
+            {
+                "start": 96,
+                "end": 111,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_183.wav",
+        "text": "Ananya Gupta works as a AI engineer and has experience in Generative AI and TensorFlow and LangChain",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 35,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 58,
+                "end": 71,
+                "label": "SKILLS"
+            },
+            {
+                "start": 76,
+                "end": 86,
+                "label": "SKILLS"
+            },
+            {
+                "start": 91,
+                "end": 100,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_184.wav",
+        "text": "Kabir Khan works as a business analyst and has experience in SQL and Machine Learning and C++",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 38,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 61,
+                "end": 64,
+                "label": "SKILLS"
+            },
+            {
+                "start": 69,
+                "end": 85,
+                "label": "SKILLS"
+            },
+            {
+                "start": 90,
+                "end": 93,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_185.wav",
+        "text": "Devansh Agarwal is a software engineer at Flipkart in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 38,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 42,
+                "end": 50,
+                "label": "ORG"
+            },
+            {
+                "start": 54,
+                "end": 60,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_186.wav",
+        "text": "NVIDIA hired Neha Reddy as a business analyst in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 23,
+                "label": "PERSON"
+            },
+            {
+                "start": 29,
+                "end": 45,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 49,
+                "end": 55,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_187.wav",
+        "text": "Meera Nair works as a machine learning engineer and has experience in Java and C++ and Statistics",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 47,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 70,
+                "end": 74,
+                "label": "SKILLS"
+            },
+            {
+                "start": 79,
+                "end": 82,
+                "label": "SKILLS"
+            },
+            {
+                "start": 87,
+                "end": 97,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_188.wav",
+        "text": "Neha Reddy works as a software engineer and has experience in C++ and NumPy and Deep Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 62,
+                "end": 65,
+                "label": "SKILLS"
+            },
+            {
+                "start": 70,
+                "end": 75,
+                "label": "SKILLS"
+            },
+            {
+                "start": 80,
+                "end": 93,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_189.wav",
+        "text": "Karan Malhotra is a data analyst at IBM in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 32,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 36,
+                "end": 39,
+                "label": "ORG"
+            },
+            {
+                "start": 43,
+                "end": 52,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_190.wav",
+        "text": "Kabir Khan studied BTech in Mathematics at Manipal University and knows Machine Learning and Java",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 39,
+                "label": "DEGREE"
+            },
+            {
+                "start": 43,
+                "end": 61,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 72,
+                "end": 88,
+                "label": "SKILLS"
+            },
+            {
+                "start": 93,
+                "end": 97,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_191.wav",
+        "text": "Ishita Jain completed BE in Information Technology from Jadavpur University and lives in Patna",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 50,
+                "label": "DEGREE"
+            },
+            {
+                "start": 56,
+                "end": 75,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 89,
+                "end": 94,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_192.wav",
+        "text": "Neha Reddy studied BE in Information Technology at Jadavpur University and knows Transformers and LangChain",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 47,
+                "label": "DEGREE"
+            },
+            {
+                "start": 51,
+                "end": 70,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 81,
+                "end": 93,
+                "label": "SKILLS"
+            },
+            {
+                "start": 98,
+                "end": 107,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_193.wav",
+        "text": "Priya Singh completed BSc Mathematics from Jadavpur University and lives in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 37,
+                "label": "DEGREE"
+            },
+            {
+                "start": 43,
+                "end": 62,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 76,
+                "end": 82,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_194.wav",
+        "text": "Aditya Kumar studied BSc Mathematics at Manipal University and knows NLP and NLP",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 36,
+                "label": "DEGREE"
+            },
+            {
+                "start": 40,
+                "end": 58,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 69,
+                "end": 72,
+                "label": "SKILLS"
+            },
+            {
+                "start": 77,
+                "end": 80,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_195.wav",
+        "text": "Sneha Kapoor completed Bachelor of Technology in Computer Science from IIT Bombay and lives in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 65,
+                "label": "DEGREE"
+            },
+            {
+                "start": 71,
+                "end": 81,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 95,
+                "end": 101,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_196.wav",
+        "text": "Sneha Kapoor completed BE in Information Technology from Jadavpur University and lives in Kolkata",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 51,
+                "label": "DEGREE"
+            },
+            {
+                "start": 57,
+                "end": 76,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 90,
+                "end": 97,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_197.wav",
+        "text": "Aisha Thomas studied BTech in Mathematics at Jadavpur University and knows Transformers and Transformers",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 41,
+                "label": "DEGREE"
+            },
+            {
+                "start": 45,
+                "end": 64,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 75,
+                "end": 87,
+                "label": "SKILLS"
+            },
+            {
+                "start": 92,
+                "end": 104,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_198.wav",
+        "text": "Aditya Kumar completed Bachelor of Technology in Computer Science from IIT Delhi and lives in Patna",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 65,
+                "label": "DEGREE"
+            },
+            {
+                "start": 71,
+                "end": 80,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 94,
+                "end": 99,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_199.wav",
+        "text": "Deloitte hired Nikhil Joshi as a data scientist in Chennai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "ORG"
+            },
+            {
+                "start": 15,
+                "end": 27,
+                "label": "PERSON"
+            },
+            {
+                "start": 33,
+                "end": 47,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 51,
+                "end": 58,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_200.wav",
+        "text": "Zoho hired Neha Reddy as a NLP engineer in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 4,
+                "label": "ORG"
+            },
+            {
+                "start": 11,
+                "end": 21,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 43,
+                "end": 49,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_201.wav",
+        "text": "Pooja Mishra works as a data analyst and has experience in NLP and Statistics and NumPy",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 36,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 59,
+                "end": 62,
+                "label": "SKILLS"
+            },
+            {
+                "start": 67,
+                "end": 77,
+                "label": "SKILLS"
+            },
+            {
+                "start": 82,
+                "end": 87,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_202.wav",
+        "text": "Vikram Rao works as a business analyst and has experience in Scikit Learn and LangChain and Deep Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 38,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 61,
+                "end": 73,
+                "label": "SKILLS"
+            },
+            {
+                "start": 78,
+                "end": 87,
+                "label": "SKILLS"
+            },
+            {
+                "start": 92,
+                "end": 105,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_203.wav",
+        "text": "Kabir Khan completed Bachelor of Technology in Computer Science from University of Mumbai and lives in Hyderabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 63,
+                "label": "DEGREE"
+            },
+            {
+                "start": 69,
+                "end": 89,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 103,
+                "end": 112,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_204.wav",
+        "text": "Deloitte hired Aditya Kumar as a business analyst in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 8,
+                "label": "ORG"
+            },
+            {
+                "start": 15,
+                "end": 27,
+                "label": "PERSON"
+            },
+            {
+                "start": 33,
+                "end": 49,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 53,
+                "end": 63,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_205.wav",
+        "text": "Ishita Jain studied MSc Data Science at Jadavpur University and knows Scikit Learn and LangChain",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 36,
+                "label": "DEGREE"
+            },
+            {
+                "start": 40,
+                "end": 59,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 70,
+                "end": 82,
+                "label": "SKILLS"
+            },
+            {
+                "start": 87,
+                "end": 96,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_206.wav",
+        "text": "IBM hired Rohan Verma as a data engineer in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 21,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 40,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 44,
+                "end": 48,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_207.wav",
+        "text": "Rahul Mehta studied MSc Data Science at BHU and knows Transformers and SQL",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 36,
+                "label": "DEGREE"
+            },
+            {
+                "start": 40,
+                "end": 43,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 54,
+                "end": 66,
+                "label": "SKILLS"
+            },
+            {
+                "start": 71,
+                "end": 74,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_208.wav",
+        "text": "Meera Nair studied MSc Data Science at Jadavpur University and knows Power BI and Power BI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 35,
+                "label": "DEGREE"
+            },
+            {
+                "start": 39,
+                "end": 58,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 69,
+                "end": 77,
+                "label": "SKILLS"
+            },
+            {
+                "start": 82,
+                "end": 90,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_209.wav",
+        "text": "Ananya Gupta completed BE in Information Technology from BHU and lives in Bangalore",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 51,
+                "label": "DEGREE"
+            },
+            {
+                "start": 57,
+                "end": 60,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 74,
+                "end": 83,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_210.wav",
+        "text": "Adobe hired Riya Bose as a deep learning engineer in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 21,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 49,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 53,
+                "end": 59,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_211.wav",
+        "text": "Devansh Agarwal studied BSc Statistics at BHU and knows C++ and TensorFlow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 15,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 38,
+                "label": "DEGREE"
+            },
+            {
+                "start": 42,
+                "end": 45,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 56,
+                "end": 59,
+                "label": "SKILLS"
+            },
+            {
+                "start": 64,
+                "end": 74,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_212.wav",
+        "text": "Nikhil Joshi works as a deep learning engineer and has experience in Computer Vision and Hugging Face and Python",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 46,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 69,
+                "end": 84,
+                "label": "SKILLS"
+            },
+            {
+                "start": 89,
+                "end": 101,
+                "label": "SKILLS"
+            },
+            {
+                "start": 106,
+                "end": 112,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_213.wav",
+        "text": "Aditya Kumar studied MTech in Artificial Intelligence at Manipal University and knows Power BI and Python",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 53,
+                "label": "DEGREE"
+            },
+            {
+                "start": 57,
+                "end": 75,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 86,
+                "end": 94,
+                "label": "SKILLS"
+            },
+            {
+                "start": 99,
+                "end": 105,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_214.wav",
+        "text": "Rohan Verma completed MSc Data Science from NIT Trichy and lives in Noida",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 38,
+                "label": "DEGREE"
+            },
+            {
+                "start": 44,
+                "end": 54,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 68,
+                "end": 73,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_215.wav",
+        "text": "Aarav Sharma studied BSc Statistics at VIT and knows Generative AI and Pandas",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 35,
+                "label": "DEGREE"
+            },
+            {
+                "start": 39,
+                "end": 42,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 53,
+                "end": 66,
+                "label": "SKILLS"
+            },
+            {
+                "start": 71,
+                "end": 77,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_216.wav",
+        "text": "Amazon hired Rohan Verma as a deep learning engineer in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 24,
+                "label": "PERSON"
+            },
+            {
+                "start": 30,
+                "end": 52,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 56,
+                "end": 65,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_217.wav",
+        "text": "Aditya Kumar completed BE in Information Technology from Jadavpur University and lives in Bangalore",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 51,
+                "label": "DEGREE"
+            },
+            {
+                "start": 57,
+                "end": 76,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 90,
+                "end": 99,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_218.wav",
+        "text": "Neha Reddy works as a AI engineer and has experience in Computer Vision and PyTorch and Hugging Face",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 33,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 56,
+                "end": 71,
+                "label": "SKILLS"
+            },
+            {
+                "start": 76,
+                "end": 83,
+                "label": "SKILLS"
+            },
+            {
+                "start": 88,
+                "end": 100,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_219.wav",
+        "text": "Accenture hired Sanya Das as a AI engineer in Kolkata",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "ORG"
+            },
+            {
+                "start": 16,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 42,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 46,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_220.wav",
+        "text": "Zoho hired Meera Nair as a software engineer in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 4,
+                "label": "ORG"
+            },
+            {
+                "start": 11,
+                "end": 21,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 44,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 48,
+                "end": 54,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_221.wav",
+        "text": "Karan Malhotra completed MCA from Jadavpur University and lives in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 28,
+                "label": "DEGREE"
+            },
+            {
+                "start": 34,
+                "end": 53,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 67,
+                "end": 76,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_222.wav",
+        "text": "Ananya Gupta completed MCA from Delhi University and lives in Noida",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 26,
+                "label": "DEGREE"
+            },
+            {
+                "start": 32,
+                "end": 48,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 62,
+                "end": 67,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_223.wav",
+        "text": "Adobe hired Rohan Verma as a business analyst in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 23,
+                "label": "PERSON"
+            },
+            {
+                "start": 29,
+                "end": 45,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 49,
+                "end": 55,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_224.wav",
+        "text": "Sanya Das studied MTech in Artificial Intelligence at BHU and knows Computer Vision and Machine Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 50,
+                "label": "DEGREE"
+            },
+            {
+                "start": 54,
+                "end": 57,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 68,
+                "end": 83,
+                "label": "SKILLS"
+            },
+            {
+                "start": 88,
+                "end": 104,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_225.wav",
+        "text": "Rohan Verma completed MSc Data Science from NIT Trichy and lives in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 38,
+                "label": "DEGREE"
+            },
+            {
+                "start": 44,
+                "end": 54,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 68,
+                "end": 78,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_226.wav",
+        "text": "Microsoft hired Ishita Jain as a data scientist in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "ORG"
+            },
+            {
+                "start": 16,
+                "end": 27,
+                "label": "PERSON"
+            },
+            {
+                "start": 33,
+                "end": 47,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 51,
+                "end": 61,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_227.wav",
+        "text": "Aisha Thomas completed BSc Mathematics from University of Mumbai and lives in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 38,
+                "label": "DEGREE"
+            },
+            {
+                "start": 44,
+                "end": 64,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 78,
+                "end": 84,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_228.wav",
+        "text": "Kabir Khan studied Bachelor of Technology in Computer Science at BHU and knows TensorFlow and PyTorch",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 61,
+                "label": "DEGREE"
+            },
+            {
+                "start": 65,
+                "end": 68,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 79,
+                "end": 89,
+                "label": "SKILLS"
+            },
+            {
+                "start": 94,
+                "end": 101,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_229.wav",
+        "text": "Wipro hired Pooja Mishra as a machine learning engineer in Jaipur",
+        "entities": [
+            {
+                "start": 0,
+                "end": 5,
+                "label": "ORG"
+            },
+            {
+                "start": 12,
+                "end": 24,
+                "label": "PERSON"
+            },
+            {
+                "start": 30,
+                "end": 55,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 59,
+                "end": 65,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_230.wav",
+        "text": "Aditya Kumar works as a data scientist and has experience in Scikit Learn and LangChain and Power BI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 38,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 61,
+                "end": 73,
+                "label": "SKILLS"
+            },
+            {
+                "start": 78,
+                "end": 87,
+                "label": "SKILLS"
+            },
+            {
+                "start": 92,
+                "end": 100,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_231.wav",
+        "text": "Ishita Jain is a data engineer at Flipkart in Noida",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 17,
+                "end": 30,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 34,
+                "end": 42,
+                "label": "ORG"
+            },
+            {
+                "start": 46,
+                "end": 51,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_232.wav",
+        "text": "Kabir Khan completed MTech in Artificial Intelligence from IIT Bombay and lives in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 21,
+                "end": 53,
+                "label": "DEGREE"
+            },
+            {
+                "start": 59,
+                "end": 69,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 83,
+                "end": 87,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_233.wav",
+        "text": "Rahul Mehta completed BE in Information Technology from VIT and lives in Lucknow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 50,
+                "label": "DEGREE"
+            },
+            {
+                "start": 56,
+                "end": 59,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 73,
+                "end": 80,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_234.wav",
+        "text": "Riya Bose is a machine learning engineer at Zoho in Patna",
+        "entities": [
+            {
+                "start": 0,
+                "end": 9,
+                "label": "PERSON"
+            },
+            {
+                "start": 15,
+                "end": 40,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 44,
+                "end": 48,
+                "label": "ORG"
+            },
+            {
+                "start": 52,
+                "end": 57,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_235.wav",
+        "text": "Aisha Thomas is a data analyst at Accenture in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 30,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 34,
+                "end": 43,
+                "label": "ORG"
+            },
+            {
+                "start": 47,
+                "end": 57,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_236.wav",
+        "text": "Arjun Patel completed BTech in Mathematics from Jadavpur University and lives in Ahmedabad",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 22,
+                "end": 42,
+                "label": "DEGREE"
+            },
+            {
+                "start": 48,
+                "end": 67,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 81,
+                "end": 90,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_237.wav",
+        "text": "IBM hired Devansh Agarwal as a data engineer in Chennai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 25,
+                "label": "PERSON"
+            },
+            {
+                "start": 31,
+                "end": 44,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 48,
+                "end": 55,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_238.wav",
+        "text": "Karan Malhotra studied BTech in Mathematics at IIT Delhi and knows Generative AI and Generative AI",
+        "entities": [
+            {
+                "start": 0,
+                "end": 14,
+                "label": "PERSON"
+            },
+            {
+                "start": 23,
+                "end": 43,
+                "label": "DEGREE"
+            },
+            {
+                "start": 47,
+                "end": 56,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 67,
+                "end": 80,
+                "label": "SKILLS"
+            },
+            {
+                "start": 85,
+                "end": 98,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_239.wav",
+        "text": "TCS hired Sanya Das as a NLP engineer in Delhi",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 19,
+                "label": "PERSON"
+            },
+            {
+                "start": 25,
+                "end": 37,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 41,
+                "end": 46,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_240.wav",
+        "text": "Vikram Rao studied BSc Statistics at Manipal University and knows Deep Learning and TensorFlow",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 33,
+                "label": "DEGREE"
+            },
+            {
+                "start": 37,
+                "end": 55,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 66,
+                "end": 79,
+                "label": "SKILLS"
+            },
+            {
+                "start": 84,
+                "end": 94,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_241.wav",
+        "text": "Rahul Mehta studied Bachelor of Technology in Computer Science at University of Mumbai and knows NumPy and LangChain",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 20,
+                "end": 62,
+                "label": "DEGREE"
+            },
+            {
+                "start": 66,
+                "end": 86,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 97,
+                "end": 102,
+                "label": "SKILLS"
+            },
+            {
+                "start": 107,
+                "end": 116,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_242.wav",
+        "text": "Neha Reddy studied MTech in Artificial Intelligence at Delhi University and knows Deep Learning and Deep Learning",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 51,
+                "label": "DEGREE"
+            },
+            {
+                "start": 55,
+                "end": 71,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 82,
+                "end": 95,
+                "label": "SKILLS"
+            },
+            {
+                "start": 100,
+                "end": 113,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_243.wav",
+        "text": "Google hired Arjun Patel as a data engineer in Mumbai",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 24,
+                "label": "PERSON"
+            },
+            {
+                "start": 30,
+                "end": 43,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 47,
+                "end": 53,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_244.wav",
+        "text": "Kabir Khan studied Bachelor of Technology in Computer Science at NIT Trichy and knows Computer Vision and Scikit Learn",
+        "entities": [
+            {
+                "start": 0,
+                "end": 10,
+                "label": "PERSON"
+            },
+            {
+                "start": 19,
+                "end": 61,
+                "label": "DEGREE"
+            },
+            {
+                "start": 65,
+                "end": 75,
+                "label": "INSTITUTION"
+            },
+            {
+                "start": 86,
+                "end": 101,
+                "label": "SKILLS"
+            },
+            {
+                "start": 106,
+                "end": 118,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_245.wav",
+        "text": "NVIDIA hired Riya Bose as a business analyst in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 22,
+                "label": "PERSON"
+            },
+            {
+                "start": 28,
+                "end": 44,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 48,
+                "end": 54,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_246.wav",
+        "text": "Ishita Jain is a deep learning engineer at Microsoft in Pune",
+        "entities": [
+            {
+                "start": 0,
+                "end": 11,
+                "label": "PERSON"
+            },
+            {
+                "start": 17,
+                "end": 39,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 43,
+                "end": 52,
+                "label": "ORG"
+            },
+            {
+                "start": 56,
+                "end": 60,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_247.wav",
+        "text": "NVIDIA hired Meera Nair as a NLP engineer in Gurgaon",
+        "entities": [
+            {
+                "start": 0,
+                "end": 6,
+                "label": "ORG"
+            },
+            {
+                "start": 13,
+                "end": 23,
+                "label": "PERSON"
+            },
+            {
+                "start": 29,
+                "end": 41,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 45,
+                "end": 52,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_248.wav",
+        "text": "Sneha Kapoor is a research scientist at Accenture in Bhopal",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 18,
+                "end": 36,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 40,
+                "end": 49,
+                "label": "ORG"
+            },
+            {
+                "start": 53,
+                "end": 59,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_249.wav",
+        "text": "Aisha Thomas works as a deep learning engineer and has experience in Scikit Learn and Power BI and PyTorch",
+        "entities": [
+            {
+                "start": 0,
+                "end": 12,
+                "label": "PERSON"
+            },
+            {
+                "start": 24,
+                "end": 46,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 69,
+                "end": 81,
+                "label": "SKILLS"
+            },
+            {
+                "start": 86,
+                "end": 94,
+                "label": "SKILLS"
+            },
+            {
+                "start": 99,
+                "end": 106,
+                "label": "SKILLS"
+            }
+        ],
+        "source": "synthetic_tts"
+    },
+    {
+        "audio": "synthetic_250.wav",
+        "text": "IBM hired Priya Singh as a business analyst in Chandigarh",
+        "entities": [
+            {
+                "start": 0,
+                "end": 3,
+                "label": "ORG"
+            },
+            {
+                "start": 10,
+                "end": 21,
+                "label": "PERSON"
+            },
+            {
+                "start": 27,
+                "end": 43,
+                "label": "OCCUPATION"
+            },
+            {
+                "start": 47,
+                "end": 57,
+                "label": "LOCATION"
+            }
+        ],
+        "source": "synthetic_tts"
+    }
+]

@@ -1,0 +1,1524 @@
+[
+  {
+    "audio": "audio_02.wav",
+    "text": " My name is Rohan Verma. I work as a data scientist at Google in Mumbai. I completed my Bachelor of Technology in Mathematics from Delhi Technological University. My technical skills include Python, Machine Learning, SQL, and Data Visualization.",
+    "entities": [
+      {
+        "start": 12,
+        "end": 23,
+        "label": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 51,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "label": "ORG"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "label": "LOCATION"
+      },
+      {
+        "start": 88,
+        "end": 125,
+        "label": "DEGREE"
+      },
+      {
+        "start": 131,
+        "end": 161,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 191,
+        "end": 197,
+        "label": "SKILLS"
+      },
+      {
+        "start": 199,
+        "end": 215,
+        "label": "SKILLS"
+      },
+      {
+        "start": 217,
+        "end": 220,
+        "label": "SKILLS"
+      },
+      {
+        "start": 226,
+        "end": 244,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_03.wav",
+    "text": " I am Kunal Kapoor, a software developer at Infosys. I live in Pune and graduated from VIT Vellore with a BTech degree in Information Technology. I have experience working with Java, Python, React and Cloud Computing.",
+    "entities": [
+      {
+        "start": 6,
+        "end": 18,
+        "label": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 40,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 44,
+        "end": 51,
+        "label": "ORG"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "label": "LOCATION"
+      },
+      {
+        "start": 87,
+        "end": 98,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 177,
+        "end": 181,
+        "label": "SKILLS"
+      },
+      {
+        "start": 183,
+        "end": 189,
+        "label": "SKILLS"
+      },
+      {
+        "start": 191,
+        "end": 196,
+        "label": "SKILLS"
+      },
+      {
+        "start": 201,
+        "end": 216,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_04.wav",
+    "text": " My colleague is Aman Gupta. He is an Artificial Intelligence Engineer at Microsoft in Hyderabad. He completed his MTECH from IIT Kanpur. His main areas of expertise are deep learning, computer vision, pytorch, and natural language processing.",
+    "entities": [
+      {
+        "start": 17,
+        "end": 27,
+        "label": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 70,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 74,
+        "end": 83,
+        "label": "ORG"
+      },
+      {
+        "start": 87,
+        "end": 96,
+        "label": "LOCATION"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "label": "DEGREE"
+      },
+      {
+        "start": 126,
+        "end": 136,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 170,
+        "end": 183,
+        "label": "SKILLS"
+      },
+      {
+        "start": 185,
+        "end": 200,
+        "label": "SKILLS"
+      },
+      {
+        "start": 202,
+        "end": 209,
+        "label": "SKILLS"
+      },
+      {
+        "start": 215,
+        "end": 242,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_05.wav",
+    "text": " Priya Singh works as a business analyst at Deloitte in Delhi. She completed her MBA from IIM Bangalore. She is skilled in Excel, SQL, Power BI, Tableau and statistical analysis.",
+    "entities": [
+      {
+        "start": 1,
+        "end": 12,
+        "label": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 40,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 44,
+        "end": 52,
+        "label": "ORG"
+      },
+      {
+        "start": 56,
+        "end": 61,
+        "label": "LOCATION"
+      },
+      {
+        "start": 81,
+        "end": 84,
+        "label": "DEGREE"
+      },
+      {
+        "start": 90,
+        "end": 103,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 123,
+        "end": 128,
+        "label": "SKILLS"
+      },
+      {
+        "start": 130,
+        "end": 133,
+        "label": "SKILLS"
+      },
+      {
+        "start": 135,
+        "end": 143,
+        "label": "SKILLS"
+      },
+      {
+        "start": 145,
+        "end": 152,
+        "label": "SKILLS"
+      },
+      {
+        "start": 157,
+        "end": 177,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_06.wav",
+    "text": " My name is Devanshi Malhotra. I am currently working as a cyber security analyst at IBM in Chennai. I completed my BTECH from NIT Warangal. My technical skills include Linux, Python, networking, ethical hacking, and network security.",
+    "entities": [
+      {
+        "start": 12,
+        "end": 29,
+        "label": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 81,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 85,
+        "end": 88,
+        "label": "ORG"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "label": "LOCATION"
+      },
+      {
+        "start": 116,
+        "end": 121,
+        "label": "DEGREE"
+      },
+      {
+        "start": 127,
+        "end": 139,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 169,
+        "end": 174,
+        "label": "SKILLS"
+      },
+      {
+        "start": 176,
+        "end": 182,
+        "label": "SKILLS"
+      },
+      {
+        "start": 184,
+        "end": 194,
+        "label": "SKILLS"
+      },
+      {
+        "start": 196,
+        "end": 211,
+        "label": "SKILLS"
+      },
+      {
+        "start": 217,
+        "end": 233,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_07.wav",
+    "text": " Ananya Rao is a machine learning engineer at Amazon. She lives in Bangalore and completed her M-Tech in Artificial Intelligence from IIT Hyderabad. She regularly works with TensorFlow, PyTorch, ScikitLearn and large language models.",
+    "entities": [
+      {
+        "start": 1,
+        "end": 11,
+        "label": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 42,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 46,
+        "end": 52,
+        "label": "ORG"
+      },
+      {
+        "start": 67,
+        "end": 76,
+        "label": "LOCATION"
+      },
+      {
+        "start": 95,
+        "end": 101,
+        "label": "DEGREE"
+      },
+      {
+        "start": 134,
+        "end": 147,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 174,
+        "end": 184,
+        "label": "SKILLS"
+      },
+      {
+        "start": 186,
+        "end": 193,
+        "label": "SKILLS"
+      },
+      {
+        "start": 195,
+        "end": 206,
+        "label": "SKILLS"
+      },
+      {
+        "start": 211,
+        "end": 232,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_08.wav",
+    "text": " I recently met Vikram Patel, who works as a Database Administrator at Oracle in Ahmedabad. He graduated from Nirma University with a Bachelor of Engineering degree. His skills include MySQL, PostgreSQL, MongoDB, Database Optimization, and Python.",
+    "entities": [
+      {
+        "start": 16,
+        "end": 28,
+        "label": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 67,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 71,
+        "end": 77,
+        "label": "ORG"
+      },
+      {
+        "start": 81,
+        "end": 90,
+        "label": "LOCATION"
+      },
+      {
+        "start": 134,
+        "end": 157,
+        "label": "DEGREE"
+      },
+      {
+        "start": 110,
+        "end": 126,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 185,
+        "end": 190,
+        "label": "SKILLS"
+      },
+      {
+        "start": 192,
+        "end": 202,
+        "label": "SKILLS"
+      },
+      {
+        "start": 204,
+        "end": 211,
+        "label": "SKILLS"
+      },
+      {
+        "start": 213,
+        "end": 234,
+        "label": "SKILLS"
+      },
+      {
+        "start": 240,
+        "end": 246,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_10.wav",
+    "text": " Rahul Mehta is a cloud engineer working at Accenture in Gurugram. He completed his BTEC from Thapar Institute of Engineering and Technology. He has experience with AWS, Docker, Kubernetes, Python and distributed systems.",
+    "entities": [
+      {
+        "start": 1,
+        "end": 12,
+        "label": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 44,
+        "end": 53,
+        "label": "ORG"
+      },
+      {
+        "start": 57,
+        "end": 65,
+        "label": "LOCATION"
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "label": "DEGREE"
+      },
+      {
+        "start": 94,
+        "end": 140,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 165,
+        "end": 168,
+        "label": "SKILLS"
+      },
+      {
+        "start": 170,
+        "end": 176,
+        "label": "SKILLS"
+      },
+      {
+        "start": 178,
+        "end": 188,
+        "label": "SKILLS"
+      },
+      {
+        "start": 190,
+        "end": 196,
+        "label": "SKILLS"
+      },
+      {
+        "start": 201,
+        "end": 220,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_13.wav",
+    "text": " Yesterday, my friend Rohit and I went to a restaurant called the Yellow Chilli in Lucknow. We ordered paneer tikka, butter naan and dal makhani. The restaurant was crowded, but the food was delicious. We decided to visit again next month.",
+    "entities": [
+      {
+        "start": 22,
+        "end": 27,
+        "label": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 79,
+        "label": "ORG"
+      },
+      {
+        "start": 83,
+        "end": 90,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_14.wav",
+    "text": " And when I was in school, my favorite subject was mathematics. My teacher, Mrs. Anjali Verma, always encouraged students to solve problems independently. I studied at Sunrise Public School in Gorakhpur before moving to another city for college.",
+    "entities": [
+      {
+        "start": 81,
+        "end": 93,
+        "label": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 189,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 193,
+        "end": 202,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_15.wav",
+    "text": " I have been following cricket since childhood. India played an exciting match against Australia last Sunday. Virat Kohli scored an impressive number of runs, while Jasprit Bumrah performed exceptionally well. My friends and I watched the entire match together.",
+    "entities": [
+      {
+        "start": 48,
+        "end": 53,
+        "label": "LOCATION"
+      },
+      {
+        "start": 87,
+        "end": 96,
+        "label": "LOCATION"
+      },
+      {
+        "start": 110,
+        "end": 121,
+        "label": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 179,
+        "label": "PERSON"
+      }
+    ]
+  },
+  {
+    "audio": "audio_17.wav",
+    "text": " Recently, I watched 3 Idiots again with my friends. The movie reminded me of my college days and the importance of following one's passion. We also discussed other films directed by Rajkumar Hirani, including PK and Sanju.",
+    "entities": [
+      {
+        "start": 183,
+        "end": 198,
+        "label": "PERSON"
+      }
+    ]
+  },
+  {
+    "audio": "audio_19.wav",
+    "text": " It was raining heavily in Gorakhpur yesterday evening. Several roads were flooded and traffic moved very slowly. The weather department had already issued a warning for eastern Uttar Pradesh. Fortunately, the rain stopped during the night.",
+    "entities": [
+      {
+        "start": 27,
+        "end": 36,
+        "label": "LOCATION"
+      },
+      {
+        "start": 170,
+        "end": 191,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_20.wav",
+    "text": " My family celebrates Diwali every year with great enthusiasm. Last year, we visited my grandparents in Varanasi. My grandmother prepared traditional sweets and everyone decorated the house with lamps and flowers. We spent the evening together.",
+    "entities": [
+      {
+        "start": 104,
+        "end": 112,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_21.wav",
+    "text": " And last Monday, I visited the State Bank of India branch near my house to update my bank details. The queue was quite long, so I had to wait for almost 30 minutes. The employee helped me complete the required paperwork.",
+    "entities": [
+      {
+        "start": 32,
+        "end": 51,
+        "label": "ORG"
+      }
+    ]
+  },
+  {
+    "audio": "audio_23.wav",
+    "text": " My uncle visited Apollo Hospital in Lucknow last week for a routine health checkup. The doctor recommended regular exercise, a balanced diet and adequate sleep. He has decided to start walking every morning.",
+    "entities": [
+      {
+        "start": 18,
+        "end": 33,
+        "label": "ORG"
+      },
+      {
+        "start": 37,
+        "end": 44,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_24.wav",
+    "text": " I usually read the newspaper in the morning to stay informed about national and international events. Recently, I have been following developments in space exploration, climate change and the Indian economy.",
+    "entities": []
+  },
+  {
+    "audio": "audio_26.wav",
+    "text": " Hello everyone, my name is Akash and I am from Delhi. I am currently pursuing my Bachelor of Technology at Indian Institute of Information Technology, Bhagalpur. I am a passionate learner who enjoys exploring new technologies, improving my skills and taking on new challenges. I am particularly interested in developing my technical knowledge and growing as a person. I look forward to learning new things, meeting new people and making the most of the opportunities ahead. Thank you.",
+    "entities": [
+      {
+        "start": 28,
+        "end": 33,
+        "label": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 104,
+        "label": "DEGREE"
+      },
+      {
+        "start": 108,
+        "end": 161,
+        "label": "INSTITUTION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_29.wav",
+    "text": "Rahul is pursuing computer science from National Institute of Technology, Warangal",
+    "entities": [
+      {
+        "start": 0,
+        "end": 5,
+        "label": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 72,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 74,
+        "end": 82,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_30.wav",
+    "text": "My technical skills include python, java, machine learning, deep learning and natural language processing.",
+    "entities": [
+      {
+        "start": 28,
+        "end": 34,
+        "label": "SKILLS"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "label": "SKILLS"
+      },
+      {
+        "start": 42,
+        "end": 58,
+        "label": "SKILLS"
+      },
+      {
+        "start": 60,
+        "end": 73,
+        "label": "SKILLS"
+      },
+      {
+        "start": 78,
+        "end": 105,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_32.wav",
+    "text": "Hi, I'm Neha Kapoor.I work as software developer at Infosys and my office is located in Pune.",
+    "entities": [
+      {
+        "start": 8,
+        "end": 19,
+        "label": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 48,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "label": "ORG"
+      },
+      {
+        "start": 88,
+        "end": 92,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_33.wav",
+    "text": "I completed my bachelor of science in computer science from Delhi University, located in New Delhi.",
+    "entities": [
+      {
+        "start": 15,
+        "end": 54,
+        "label": "DEGREE"
+      },
+      {
+        "start": 60,
+        "end": 76,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 89,
+        "end": 98,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_35.wav",
+    "text": "I have hands-on experience with Python, C++, Java, SQL, Power BI, Tableau, and machine learning.",
+    "entities": [
+      {
+        "start": 32,
+        "end": 38,
+        "label": "SKILLS"
+      },
+      {
+        "start": 40,
+        "end": 43,
+        "label": "SKILLS"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "label": "SKILLS"
+      },
+      {
+        "start": 51,
+        "end": 54,
+        "label": "SKILLS"
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "label": "SKILLS"
+      },
+      {
+        "start": 66,
+        "end": 73,
+        "label": "SKILLS"
+      },
+      {
+        "start": 79,
+        "end": 95,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_36.wav",
+    "text": "My friend Riya is pursuing a Master of Technology in Artificial Intelligence at IIT Hyderabad.",
+    "entities": [
+      {
+        "start": 10,
+        "end": 14,
+        "label": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "label": "DEGREE"
+      },
+      {
+        "start": 53,
+        "end": 76,
+        "label": "SKILLS"
+      },
+      {
+        "start": 80,
+        "end": 93,
+        "label": "INSTITUTION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_39.wav",
+    "text": "My name is Vikram Singh, and I am an artificial intelligence engineer. I graduated with a Bachelor of Technology from NIT Kurukshetra and currently work at Samsung in Delhi. My technical skills include Python, deep learning, computer vision, and natural language processing.",
+    "entities": [
+      {
+        "start": 11,
+        "end": 23,
+        "label": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 69,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 90,
+        "end": 112,
+        "label": "DEGREE"
+      },
+      {
+        "start": 118,
+        "end": 133,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 156,
+        "end": 163,
+        "label": "ORG"
+      },
+      {
+        "start": 167,
+        "end": 172,
+        "label": "LOCATION"
+      },
+      {
+        "start": 202,
+        "end": 208,
+        "label": "SKILLS"
+      },
+      {
+        "start": 210,
+        "end": 223,
+        "label": "SKILLS"
+      },
+      {
+        "start": 225,
+        "end": 240,
+        "label": "SKILLS"
+      },
+      {
+        "start": 246,
+        "end": 273,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_40.wav",
+    "text": "I enjoy learning Python, reading technology blogs, playing cricket, and exploring new places. My favourite city is Jaipur.",
+    "entities": [
+      {
+        "start": 17,
+        "end": 23,
+        "label": "SKILLS"
+      },
+      {
+        "start": 115,
+        "end": 121,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_43.wav",
+    "text": "After completing my studies at the National Institute of Technology, Rourkela, I joined Wipro as a machine learning engineer in Chennai.",
+    "entities": [
+      {
+        "start": 35,
+        "end": 67,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 69,
+        "end": 77,
+        "label": "LOCATION"
+      },
+      {
+        "start": 88,
+        "end": 93,
+        "label": "ORG"
+      },
+      {
+        "start": 99,
+        "end": 124,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 128,
+        "end": 135,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_45.wav",
+    "text": "My name is Ananya Sharma, and I work as a data scientist at Adobe in Bengaluru. I completed my Master of Technology in Artificial Intelligence from IIT Hyderabad after graduating with a Bachelor of Technology from NIT Jaipur. In my current role, I work on projects involving predictive analytics, customer segmentation, and recommendation systems. My daily work involves using Python, SQL, TensorFlow, PyTorch, and Scikit-learn. I also collaborate with software engineers and business analysts to develop solutions for real-world problems. Before joining Adobe, I completed an internship at Infosys in Pune, where I worked on data preprocessing and machine learning models. I hope to develop expertise in deep learning and large language models in the coming years.",
+    "entities": [
+      {
+        "start": 11,
+        "end": 24,
+        "label": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 56,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 60,
+        "end": 65,
+        "label": "ORG"
+      },
+      {
+        "start": 69,
+        "end": 78,
+        "label": "LOCATION"
+      },
+      {
+        "start": 95,
+        "end": 115,
+        "label": "DEGREE"
+      },
+      {
+        "start": 119,
+        "end": 142,
+        "label": "SKILLS"
+      },
+      {
+        "start": 148,
+        "end": 161,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 186,
+        "end": 208,
+        "label": "DEGREE"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 275,
+        "end": 295,
+        "label": "SKILLS"
+      },
+      {
+        "start": 297,
+        "end": 318,
+        "label": "SKILLS"
+      },
+      {
+        "start": 324,
+        "end": 346,
+        "label": "SKILLS"
+      },
+      {
+        "start": 377,
+        "end": 383,
+        "label": "SKILLS"
+      },
+      {
+        "start": 385,
+        "end": 388,
+        "label": "SKILLS"
+      },
+      {
+        "start": 390,
+        "end": 400,
+        "label": "SKILLS"
+      },
+      {
+        "start": 402,
+        "end": 409,
+        "label": "SKILLS"
+      },
+      {
+        "start": 415,
+        "end": 427,
+        "label": "SKILLS"
+      },
+      {
+        "start": 453,
+        "end": 471,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 476,
+        "end": 493,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 591,
+        "end": 598,
+        "label": "ORG"
+      },
+      {
+        "start": 602,
+        "end": 606,
+        "label": "LOCATION"
+      },
+      {
+        "start": 626,
+        "end": 644,
+        "label": "SKILLS"
+      },
+      {
+        "start": 649,
+        "end": 665,
+        "label": "SKILLS"
+      },
+      {
+        "start": 705,
+        "end": 718,
+        "label": "SKILLS"
+      },
+      {
+        "start": 723,
+        "end": 744,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_46.wav",
+    "text": "Technology has changed the way people communicate, study, and work. My friend Arjun works as a software engineer at Microsoft in Hyderabad, and he often tells me about the applications of artificial intelligence in everyday life. He recently completed a certification in cloud computing and has started learning machine learning using Python. Another friend, Priya, is pursuing a Bachelor of Technology from Delhi Technological University. She is interested in computer vision, natural language processing, and robotics. Both of them believe that programming languages such as Python, Java, and C++ are important for building a strong technical foundation. We regularly discuss new developments in artificial intelligence and share useful learning resources with each other.",
+    "entities": [
+      {
+        "start": 78,
+        "end": 83,
+        "label": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 112,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 116,
+        "end": 125,
+        "label": "ORG"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "label": "LOCATION"
+      },
+      {
+        "start": 188,
+        "end": 211,
+        "label": "SKILLS"
+      },
+      {
+        "start": 271,
+        "end": 286,
+        "label": "SKILLS"
+      },
+      {
+        "start": 312,
+        "end": 328,
+        "label": "SKILLS"
+      },
+      {
+        "start": 335,
+        "end": 341,
+        "label": "SKILLS"
+      },
+      {
+        "start": 359,
+        "end": 364,
+        "label": "PERSON"
+      },
+      {
+        "start": 380,
+        "end": 402,
+        "label": "DEGREE"
+      },
+      {
+        "start": 408,
+        "end": 438,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 461,
+        "end": 476,
+        "label": "SKILLS"
+      },
+      {
+        "start": 478,
+        "end": 505,
+        "label": "SKILLS"
+      },
+      {
+        "start": 511,
+        "end": 519,
+        "label": "SKILLS"
+      },
+      {
+        "start": 577,
+        "end": 583,
+        "label": "SKILLS"
+      },
+      {
+        "start": 585,
+        "end": 589,
+        "label": "SKILLS"
+      },
+      {
+        "start": 595,
+        "end": 598,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_47.wav",
+    "text": "After completing my Bachelor of Technology in Electronics and Communication Engineering from NIT Trichy, I decided to pursue higher education in artificial intelligence. I applied to several universities and eventually joined the Indian Institute of Science in Bengaluru for a research program. My research focuses on natural language processing, speech recognition, and deep learning. I use Python, PyTorch, Hugging Face Transformers, and NumPy for most of my experiments. My supervisor, Dr. Meera Nair, encouraged me to explore transformer architectures and develop systems that can understand human language. I am particularly interested in building intelligent applications that can extract useful information from audio recordings and convert unstructured conversations into structured data.",
+    "entities": [
+      {
+        "start": 20,
+        "end": 42,
+        "label": "DEGREE"
+      },
+      {
+        "start": 46,
+        "end": 87,
+        "label": "DEGREE"
+      },
+      {
+        "start": 93,
+        "end": 103,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 145,
+        "end": 168,
+        "label": "SKILLS"
+      },
+      {
+        "start": 230,
+        "end": 257,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 261,
+        "end": 270,
+        "label": "LOCATION"
+      },
+      {
+        "start": 318,
+        "end": 345,
+        "label": "SKILLS"
+      },
+      {
+        "start": 347,
+        "end": 365,
+        "label": "SKILLS"
+      },
+      {
+        "start": 371,
+        "end": 384,
+        "label": "SKILLS"
+      },
+      {
+        "start": 392,
+        "end": 398,
+        "label": "SKILLS"
+      },
+      {
+        "start": 400,
+        "end": 407,
+        "label": "SKILLS"
+      },
+      {
+        "start": 409,
+        "end": 434,
+        "label": "SKILLS"
+      },
+      {
+        "start": 440,
+        "end": 445,
+        "label": "SKILLS"
+      },
+      {
+        "start": 489,
+        "end": 503,
+        "label": "PERSON"
+      },
+      {
+        "start": 530,
+        "end": 555,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_48.wav",
+    "text": "Last year, three friends decided to establish a technology startup in Gurugram. Rahul Mehta became the chief technology officer, while Sneha Kapoor joined as a machine learning engineer and Aman Gupta took responsibility for backend development. Their company, DataVision Technologies, focuses on developing artificial intelligence solutions for businesses. The team uses Python, FastAPI, PostgreSQL, Docker, and TensorFlow to build and deploy applications. They are currently developing a document processing system that can identify names, organizations, locations, educational qualifications, and professional skills from unstructured text. Their long-term goal is to expand their services across India and collaborate with larger technology companies such as IBM, Amazon, and Microsoft.",
+    "entities": [
+      {
+        "start": 70,
+        "end": 78,
+        "label": "LOCATION"
+      },
+      {
+        "start": 80,
+        "end": 91,
+        "label": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 127,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 135,
+        "end": 147,
+        "label": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 185,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 190,
+        "end": 200,
+        "label": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 244,
+        "label": "SKILLS"
+      },
+      {
+        "start": 261,
+        "end": 284,
+        "label": "ORG"
+      },
+      {
+        "start": 308,
+        "end": 331,
+        "label": "SKILLS"
+      },
+      {
+        "start": 372,
+        "end": 378,
+        "label": "SKILLS"
+      },
+      {
+        "start": 380,
+        "end": 387,
+        "label": "SKILLS"
+      },
+      {
+        "start": 389,
+        "end": 399,
+        "label": "SKILLS"
+      },
+      {
+        "start": 401,
+        "end": 407,
+        "label": "SKILLS"
+      },
+      {
+        "start": 413,
+        "end": 423,
+        "label": "SKILLS"
+      },
+      {
+        "start": 700,
+        "end": 705,
+        "label": "LOCATION"
+      },
+      {
+        "start": 763,
+        "end": 766,
+        "label": "ORG"
+      },
+      {
+        "start": 768,
+        "end": 774,
+        "label": "ORG"
+      },
+      {
+        "start": 780,
+        "end": 789,
+        "label": "ORG"
+      }
+    ]
+  },
+  {
+    "audio": "audio_49.wav",
+    "text": "Every morning, I wake up early and spend some time exercising. After breakfast, I usually read articles about science, technology, and business. Sometimes I watch educational videos to understand complicated concepts, especially topics related to mathematics and programming. In the afternoon, I attend classes, complete assignments, and work on personal projects. I also try to solve coding problems because regular practice helps improve logical thinking. In the evening, I enjoy listening to music, playing outdoor games, or talking with friends. On weekends, I sometimes travel to nearby places, watch movies, or experiment with new recipes. I believe maintaining a balance between academics, hobbies, and personal development is important.",
+    "entities": []
+  },
+  {
+    "audio": "audio_50.wav",
+    "text": "Good morning. Thank you for giving me this opportunity to introduce myself. My name is Kabir Malhotra, and I am applying for the position of artificial intelligence engineer. I completed my Bachelor of Technology from IIT Roorkee, specializing in Computer Science and Engineering. I have practical experience with Python, C++, SQL, machine learning, deep learning, and natural language processing. I have also developed projects using Scikit-learn, TensorFlow, PyTorch, FastAPI, and Streamlit. During my internship at TCS in Mumbai, I worked with a team that developed predictive models for business applications. I enjoy solving challenging problems, learning new technologies, and collaborating with other developers. I hope to contribute my technical knowledge and continue growing as an engineer.",
+    "entities": [
+      {
+        "start": 87,
+        "end": 101,
+        "label": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 173,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 190,
+        "end": 212,
+        "label": "DEGREE"
+      },
+      {
+        "start": 218,
+        "end": 229,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 247,
+        "end": 279,
+        "label": "SKILLS"
+      },
+      {
+        "start": 314,
+        "end": 320,
+        "label": "SKILLS"
+      },
+      {
+        "start": 322,
+        "end": 325,
+        "label": "SKILLS"
+      },
+      {
+        "start": 327,
+        "end": 330,
+        "label": "SKILLS"
+      },
+      {
+        "start": 332,
+        "end": 348,
+        "label": "SKILLS"
+      },
+      {
+        "start": 350,
+        "end": 363,
+        "label": "SKILLS"
+      },
+      {
+        "start": 369,
+        "end": 396,
+        "label": "SKILLS"
+      },
+      {
+        "start": 435,
+        "end": 447,
+        "label": "SKILLS"
+      },
+      {
+        "start": 449,
+        "end": 459,
+        "label": "SKILLS"
+      },
+      {
+        "start": 461,
+        "end": 468,
+        "label": "SKILLS"
+      },
+      {
+        "start": 470,
+        "end": 477,
+        "label": "SKILLS"
+      },
+      {
+        "start": 483,
+        "end": 492,
+        "label": "SKILLS"
+      },
+      {
+        "start": 518,
+        "end": 521,
+        "label": "ORG"
+      },
+      {
+        "start": 525,
+        "end": 531,
+        "label": "LOCATION"
+      },
+      {
+        "start": 569,
+        "end": 586,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_51.wav",
+    "text": "A few months ago, my cousin Neha moved from Lucknow to Bengaluru after receiving a job offer from Google. She had completed her Bachelor of Technology from the Institute of Engineering and Technology in Lucknow and later pursued a Master of Technology from IIT Madras. Her specialization was data science, and she had developed several projects using Python, SQL, machine learning, and Power BI. Her colleague, Vikram, works as a cloud engineer at Amazon in Chennai. They recently started collaborating on a project involving speech recognition and natural language processing. Their team uses AWS, Docker, FastAPI, and PyTorch to develop applications. Outside work, Neha enjoys travelling, photography, reading books, and exploring different cultures.",
+    "entities": [
+      {
+        "start": 28,
+        "end": 32,
+        "label": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 51,
+        "label": "LOCATION"
+      },
+      {
+        "start": 55,
+        "end": 64,
+        "label": "LOCATION"
+      },
+      {
+        "start": 98,
+        "end": 104,
+        "label": "ORG"
+      },
+      {
+        "start": 128,
+        "end": 150,
+        "label": "DEGREE"
+      },
+      {
+        "start": 160,
+        "end": 199,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 203,
+        "end": 210,
+        "label": "LOCATION"
+      },
+      {
+        "start": 231,
+        "end": 251,
+        "label": "DEGREE"
+      },
+      {
+        "start": 257,
+        "end": 267,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 292,
+        "end": 304,
+        "label": "SKILLS"
+      },
+      {
+        "start": 351,
+        "end": 357,
+        "label": "SKILLS"
+      },
+      {
+        "start": 359,
+        "end": 362,
+        "label": "SKILLS"
+      },
+      {
+        "start": 364,
+        "end": 380,
+        "label": "SKILLS"
+      },
+      {
+        "start": 386,
+        "end": 394,
+        "label": "SKILLS"
+      },
+      {
+        "start": 411,
+        "end": 417,
+        "label": "PERSON"
+      },
+      {
+        "start": 430,
+        "end": 444,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 448,
+        "end": 454,
+        "label": "ORG"
+      },
+      {
+        "start": 458,
+        "end": 465,
+        "label": "LOCATION"
+      },
+      {
+        "start": 526,
+        "end": 544,
+        "label": "SKILLS"
+      },
+      {
+        "start": 549,
+        "end": 576,
+        "label": "SKILLS"
+      },
+      {
+        "start": 594,
+        "end": 597,
+        "label": "SKILLS"
+      },
+      {
+        "start": 599,
+        "end": 605,
+        "label": "SKILLS"
+      },
+      {
+        "start": 607,
+        "end": 614,
+        "label": "SKILLS"
+      },
+      {
+        "start": 620,
+        "end": 627,
+        "label": "SKILLS"
+      }
+    ]
+  }
+]

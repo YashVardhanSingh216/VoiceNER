@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Model files (large trained models)
+models/
+
+# Temporary audio files
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

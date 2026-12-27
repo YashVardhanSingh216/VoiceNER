@@ -1,0 +1,291 @@
+[
+  {
+    "audio": "audio_01.wav",
+    "text": " Hello, my name is Arjun Mehta. I am a machine learning engineer working at Microsoft in Hyderabad. I completed my BTECH in computer science from IIT Bombay. I have experience with Python, SQL, TensorFlow, and Pytorch. I am currently learning natural language processing and deep learning. My colleague Priya Sharma works as a data scientist at Amazon in Bangalore. She completed her M-Tech from NIT Trichy.",
+    "entities": [
+      {
+        "start": 19,
+        "end": 30,
+        "label": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 64,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 76,
+        "end": 85,
+        "label": "ORG"
+      },
+      {
+        "start": 89,
+        "end": 98,
+        "label": "LOCATION"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "label": "DEGREE"
+      },
+      {
+        "start": 146,
+        "end": 156,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 181,
+        "end": 187,
+        "label": "SKILLS"
+      },
+      {
+        "start": 189,
+        "end": 192,
+        "label": "SKILLS"
+      },
+      {
+        "start": 194,
+        "end": 204,
+        "label": "SKILLS"
+      },
+      {
+        "start": 210,
+        "end": 217,
+        "label": "SKILLS"
+      },
+      {
+        "start": 243,
+        "end": 270,
+        "label": "SKILLS"
+      },
+      {
+        "start": 275,
+        "end": 288,
+        "label": "SKILLS"
+      },
+      {
+        "start": 303,
+        "end": 315,
+        "label": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 341,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 345,
+        "end": 351,
+        "label": "ORG"
+      },
+      {
+        "start": 355,
+        "end": 364,
+        "label": "LOCATION"
+      },
+      {
+        "start": 384,
+        "end": 390,
+        "label": "DEGREE"
+      },
+      {
+        "start": 396,
+        "end": 406,
+        "label": "INSTITUTION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_11.wav",
+    "text": " My friend Ankit Kumar is a data analyst at Flipkart in Kolkata. He completed his BSc in statistics from Banaras Hindu University. He uses Python, SQL, Excel, Power BI and machine learning for data analysis.",
+    "entities": [
+      {
+        "start": 11,
+        "end": 22,
+        "label": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 40,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 44,
+        "end": 52,
+        "label": "ORG"
+      },
+      {
+        "start": 56,
+        "end": 63,
+        "label": "LOCATION"
+      },
+      {
+        "start": 82,
+        "end": 85,
+        "label": "DEGREE"
+      },
+      {
+        "start": 105,
+        "end": 129,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 139,
+        "end": 145,
+        "label": "SKILLS"
+      },
+      {
+        "start": 147,
+        "end": 150,
+        "label": "SKILLS"
+      },
+      {
+        "start": 152,
+        "end": 157,
+        "label": "SKILLS"
+      },
+      {
+        "start": 159,
+        "end": 167,
+        "label": "SKILLS"
+      },
+      {
+        "start": 172,
+        "end": 188,
+        "label": "SKILLS"
+      }
+    ]
+  },
+  {
+    "audio": "audio_18.wav",
+    "text": " Smartphones have become an important part of our daily lives. I usually use my phone to read news, communicate with friends, watch educational videos and manage my schedule. However, spending too much time on social media can affect productivity.",
+    "entities": []
+  },
+  {
+    "audio": "audio_25.wav",
+    "text": " Last Friday, I missed my bus while travelling from Gorakhpur to Lucknow. Fortunately, I met an old friend at the bus station who helped me find another route. Although the journey took longer than expected, I eventually reached my destination safely.",
+    "entities": [
+      {
+        "start": 52,
+        "end": 61,
+        "label": "LOCATION"
+      },
+      {
+        "start": 65,
+        "end": 72,
+        "label": "LOCATION"
+      }
+    ]
+  },
+  {
+    "audio": "audio_31.wav",
+    "text": "I enjoy reading books, learning new thing, listening to music and spending time with my friends.",
+    "entities": []
+  },
+  {
+    "audio": "audio_42.wav",
+    "text": "Yesterday, I went for a walk, watched a movie, prepared dinner, and spent some time talking with my friends.",
+    "entities": []
+  },
+  {
+    "audio": "audio_44.wav",
+    "text": "Hello everyone. My name is Rohan Verma, and I am currently pursuing a Bachelor of Technology in Computer Science from the Indian Institute of Technology, Kanpur. During my academic journey, I have developed a strong interest in artificial intelligence, machine learning, and software development. I have worked with programming languages such as Python, Java, and C++, and I am also familiar with databases like MySQL and PostgreSQL. Recently, I completed a project involving natural language processing and deep learning. My goal is to become a machine learning engineer and work with organizations such as Google, Microsoft, or Amazon. I believe that continuous learning and practical experience are essential for building a successful career in technology.",
+    "entities": [
+      {
+        "start": 27,
+        "end": 38,
+        "label": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 92,
+        "label": "DEGREE"
+      },
+      {
+        "start": 96,
+        "end": 112,
+        "label": "SKILLS"
+      },
+      {
+        "start": 122,
+        "end": 152,
+        "label": "INSTITUTION"
+      },
+      {
+        "start": 154,
+        "end": 160,
+        "label": "LOCATION"
+      },
+      {
+        "start": 228,
+        "end": 251,
+        "label": "SKILLS"
+      },
+      {
+        "start": 253,
+        "end": 269,
+        "label": "SKILLS"
+      },
+      {
+        "start": 275,
+        "end": 295,
+        "label": "SKILLS"
+      },
+      {
+        "start": 346,
+        "end": 352,
+        "label": "SKILLS"
+      },
+      {
+        "start": 354,
+        "end": 358,
+        "label": "SKILLS"
+      },
+      {
+        "start": 364,
+        "end": 367,
+        "label": "SKILLS"
+      },
+      {
+        "start": 412,
+        "end": 417,
+        "label": "SKILLS"
+      },
+      {
+        "start": 422,
+        "end": 432,
+        "label": "SKILLS"
+      },
+      {
+        "start": 476,
+        "end": 503,
+        "label": "SKILLS"
+      },
+      {
+        "start": 508,
+        "end": 521,
+        "label": "SKILLS"
+      },
+      {
+        "start": 546,
+        "end": 571,
+        "label": "OCCUPATION"
+      },
+      {
+        "start": 608,
+        "end": 614,
+        "label": "ORG"
+      },
+      {
+        "start": 616,
+        "end": 625,
+        "label": "ORG"
+      },
+      {
+        "start": 630,
+        "end": 636,
+        "label": "ORG"
+      }
+    ]
+  }
+]
