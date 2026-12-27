@@ -12,6 +12,8 @@ DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
 # Load tokenizer and model only once
+
+MODEL_ID = "Yash216/voice-ner-model"
 tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
 
 model = AutoModelForTokenClassification.from_pretrained(MODEL_PATH)
